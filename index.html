@@ -530,7 +530,7 @@ h1,h2,h3,h4{color:var(--title)}
     <div class="info">
       <h2 style="font-size:clamp(1.9rem,3.6vw,2.9rem)">Peça um orçamento sem compromisso</h2>
       <p>Diga-nos o que procura e respondemos em 2 dias úteis.</p>
-      <b>Telefone</b><p>+351 253 000 000</p>
+      <b>Telefone</b><p>+351 670 000 000</p>
       <b>Email</b><p>geral@ibuild.pt</p>
       <b>Morada</b><p>Portugal</p>
     </div>
@@ -583,7 +583,7 @@ h1,h2,h3,h4{color:var(--title)}
 <dialog id="adm-price" aria-labelledby="adm-pt"><h3 id="adm-pt">Preços</h3><div id="adm-pf"></div><div class="dact"><button class="btn" type="button" id="adm-psave">Guardar</button><button class="btn alt" type="button" id="adm-pcancel">Cancelar</button></div></dialog>
 <dialog id="adm-cap" aria-labelledby="adm-ct"><h3 id="adm-ct">Legenda da foto</h3><input id="adm-capv"><div class="dact"><button class="btn" type="button" id="adm-csave">Guardar</button><button class="btn alt" type="button" id="adm-ccancel">Cancelar</button></div></dialog>
 <input type="file" id="adm-file" accept="image/*" hidden="">
-<div id="adm-toast" hidden="">Sem permissão ou repositório não encontrado. Confirme o token (Contents: Read and write) e o nome do repositório.</div>
+<div id="adm-toast" hidden="">A publicar…</div>
 </div>
 <script>
 (function(){
@@ -1119,4 +1119,40 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
           <div class="ubey-RecordingScreen-count-down-content">
               <span id="ubey-RecordingScreen-count-count"></span>
           </div>
-      </div><g0-textarea-recorder-host id="g0-textarea-recorder"></g0-textarea-recorder-host><g0-ratings-popup-host id="g0-ratings-popup"></g0-ratings-popup-host><g0-widget-host id="g0-widget"></g0-widget-host></body></html>
+      </div><g0-textarea-recorder-host id="g0-textarea-recorder"></g0-textarea-recorder-host><g0-ratings-popup-host id="g0-ratings-popup"></g0-ratings-popup-host><g0-widget-host id="g0-widget"></g0-widget-host>
+<script src="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/js/content/sm.js" data-pname="recorder-screenshot-v3" data-asset-path="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/"></script><div style="display: none" class="ubey-RecordingScreen-count-down ubey-RecordingScreen-count-down-container">
+          <style>
+              .ubey-RecordingScreen-count-down-container {
+                  position: fixed;
+                  height: 100vh;
+                  width: 100vw;
+                  top: 0;
+                  left: 0;
+                  z-index: 9999999999999;
+                  background-color: rgba(0, 0, 0, 0.2);
+              }
+      
+              .ubey-RecordingScreen-count-down-content {
+                  position: absolute;
+                  display: flex;
+                  top: 50%;
+                  left: 50%;
+                  justify-content: center;
+                  align-items: center;
+                  color: white;
+                  height: 15em;
+                  width: 15em;
+                  transform: translate(-50%, -100%);
+                  background-color: rgba(0, 0, 0, 0.6);
+                  border-radius: 50%;
+              }
+      
+              #ubey-RecordingScreen-count-count {
+                  font-size: 14em;
+                  transform: translateY(-2%);
+              }
+          </style>
+          <div class="ubey-RecordingScreen-count-down-content">
+              <span id="ubey-RecordingScreen-count-count"></span>
+          </div>
+      </div><g0-ratings-popup-host id="g0-ratings-popup"></g0-ratings-popup-host><g0-textarea-recorder-host id="g0-textarea-recorder"></g0-textarea-recorder-host><g0-widget-host id="g0-widget"></g0-widget-host></body></html>
