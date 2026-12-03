@@ -1,15 +1,16 @@
 <!DOCTYPE html>
-<html lang="pt-PT" data-theme="light" style="--bg: #FDF1F6; --surface: #F9DDE9; --hero: #F6CFE0; --title: #5C1535; --ink: #3D2431; --muted: #765165; --line: #EBC4D5; --btn: #A8305F; --teal: #9F315E; --btn-text: #FFFFFF; --on-accent: #FFFFFF; --sky: color-mix(in srgb,#9F315E 22%,#FDF1F6);"><head>
+<html lang="pt-PT" data-theme="light" style="--bg: #EAF4F8; --surface: #D6EAF2; --hero: #CFE6F2; --title: #0F3B57; --ink: #1B3442; --muted: #4C6878; --line: #B7D3E0; --btn: #0F5C8A; --teal: #13789B; --btn-text: #FFFFFF; --on-accent: #FFFFFF; --sky: color-mix(in srgb,#13789B 22%,#EAF4F8);">
+<head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8F%A0%3C/text%3E%3C/svg%3E">
 <meta name="description" content="iBuild vende casas automatizadas e instala domótica em casas existentes: luz, estores, aquecimento e segurança no telemóvel.">
-
-
+<meta property="og:title" content="iBuild – Casas automatizadas e domótica">
+<meta property="og:description" content="Casas já automatizadas e serviços de domótica. Simule o seu orçamento online.">
 <title>iBuild – Casas automatizadas e domótica</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&amp;family=Figtree:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#F2F5F3; --surface:#FFFFFF; --ink:#1D2B33; --muted:#52646D; --line:#D3DEDA;
@@ -215,7 +216,7 @@ footer a:hover{color:var(--teal);text-decoration:underline}
 #adm-toast{position:fixed;left:50%;transform:translateX(-50%);bottom:90px;background:var(--ink);color:var(--bg);padding:.6rem 1rem;border-radius:12px;z-index:110;max-width:90vw}
 #adm-pf label{margin-top:.6rem}#adm-pf h4{margin-top:1.2rem}
 body.adm{padding-bottom:110px}
-body.adm [contenteditable]:hover{outline:1px dashed var(--teal);outline-offset:2px;cursor:text}
+body.role-ed #adm-fab{background:#075985}body.adm [contenteditable]:hover{outline:1px dashed var(--teal);outline-offset:2px;cursor:text}
 body.adm [contenteditable]:focus{outline:2px solid var(--teal);outline-offset:2px}
 .adm-sel{outline:2px solid var(--teal);outline-offset:3px}
 
@@ -391,10 +392,18 @@ body.adm{padding-bottom:84px}
 .qcode{display:flex;gap:.5rem}.qcode input{flex:1;text-transform:uppercase}.qp2{display:inline-block;border:1.5px solid var(--line);border-radius:999px;padding:.45rem .95rem;cursor:pointer;font:inherit;font-weight:600;font-size:.92rem;background:var(--surface);color:var(--ink);flex-shrink:0}.qp2:hover{border-color:var(--teal);color:var(--teal)}.qcm{font-size:.9rem;margin:.4rem 0 0;min-height:1.2em}.qcm.ok{color:var(--teal);font-weight:600}.qcm.bad{color:#B3402F}
 #promo{text-align:center}#promo [hidden]{display:none!important}#promo .pmc{display:flex;gap:.6rem;justify-content:center;align-items:center;margin:1rem 0;flex-wrap:wrap}#promo .dact{justify-content:center}
 #promo code{font:700 1.3rem 'Bricolage Grotesque',monospace;letter-spacing:.08em;background:var(--surface);border:1.5px dashed var(--teal);border-radius:12px;padding:.4rem .9rem;color:var(--title)}
+#tour{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(86px + env(safe-area-inset-bottom,0px));width:min(560px,94vw);z-index:95;background:#14202B;color:#fff;border-radius:18px;padding:1rem 1.2rem;box-shadow:0 14px 40px rgba(0,0,0,.4);font-family:Figtree,system-ui,sans-serif}
+#tour[hidden]{display:none}#tour h3{color:#fff;font-size:1.25rem;margin:.2rem 0 .3rem}#tour p{margin:0 0 .8rem;color:#DCE6EC;font-size:.97rem}
+.tr-h{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#9FB3BF}.tr-h button{background:transparent;border:0;color:#fff;font-size:1.1rem;cursor:pointer}
+.tr-f{display:flex;gap:.5rem;flex-wrap:wrap}.tr-f button{font:inherit;font-weight:600;border-radius:999px;padding:.45rem .95rem;border:1.5px solid #fff;background:transparent;color:#fff;cursor:pointer}.tr-f button:disabled{opacity:.4;cursor:default}.tr-f .p{background:#fff;color:#14202B}
+.tour-hl{outline:4px solid var(--teal);outline-offset:8px;border-radius:14px}#tour-go[hidden]{display:none}
+#au-list{list-style:none;padding:0;margin:.5rem 0 0}#au-list li{display:flex;gap:.6rem;padding:.55rem 0;border-top:1px solid #E3E9EE;color:#14202B;font-size:.93rem}#adm-audit{width:min(560px,94vw)}
+.ad-x:disabled{opacity:.35;cursor:default}
+.role-hide{display:none!important}.ad-x[hidden]{display:none}
 </style>
-<meta property="og:type" content="website"><meta property="og:title" content="iBuild – Casas automatizadas e domótica"><meta property="og:description" content="iBuild vende casas automatizadas e instala domótica em casas existentes: luz, estores, aquecimento e segurança no telemóvel."></head>
-<body inmaintabuse="1">
-<div id="topbar" role="note" hidden=""></div>
+</head>
+<body>
+<div id="topbar" hidden role="note"></div>
 <header>
   <div class="wrap">
     <a class="logo" href="#topo">i<i>Build</i></a>
@@ -419,47 +428,48 @@ body.adm{padding-bottom:84px}
       <div class="cta">
         <a class="btn" href="#casas">Ver as nossas casas</a>
         <a class="btn alt" href="#servicos">Automatizar a minha casa</a>
+        <button type="button" class="btn alt" id="tour-go">▶ Ver demonstração guiada</button>
       </div>
     </div>
     <div class="demo" id="demo" aria-label="Maquete interativa de uma casa automatizada">
       <svg id="house" viewBox="0 0 680 390" role="img" aria-label="Casa de dois pisos com garagem, painéis solares e jardim">
-<rect class="sky" x="0" y="0" width="680" height="390" rx="12"></rect>
-<circle class="sun" cx="610" cy="48" r="22"></circle><circle class="moon" cx="610" cy="48" r="18"></circle>
-<rect class="lawn" x="0" y="330" width="680" height="60"></rect>
-<rect x="622" y="262" width="8" height="68" fill="var(--ink)" opacity=".7"></rect><circle class="leaf" cx="626" cy="250" r="34"></circle>
-<rect class="wall" x="40" y="100" width="360" height="230"></rect>
-<line x1="40" y1="210" x2="400" y2="210" stroke="var(--ink)" stroke-width="2.5"></line><line x1="220" y1="100" x2="220" y2="210" stroke="var(--ink)" stroke-width="2.5"></line>
-<rect class="wall" x="400" y="215" width="170" height="115"></rect>
-<rect class="roof" x="30" y="88" width="380" height="12"></rect><rect class="roof" x="395" y="203" width="185" height="12"></rect>
-<rect class="panel" x="70" y="72" width="62" height="14" rx="2"></rect><rect class="panel" x="140" y="72" width="62" height="14" rx="2"></rect><rect class="panel" x="210" y="72" width="62" height="14" rx="2"></rect><rect class="panel" x="280" y="72" width="62" height="14" rx="2"></rect><rect class="panel" x="425" y="187" width="62" height="14" rx="2"></rect><rect class="panel" x="495" y="187" width="62" height="14" rx="2"></rect>
-<rect class="glow" x="40" y="100" width="180" height="110"></rect><rect class="glow" x="220" y="100" width="180" height="110"></rect>
-<rect class="glow" x="40" y="210" width="207" height="120"></rect><rect class="glow" x="247" y="210" width="153" height="120"></rect>
-<rect class="glass" x="80" y="125" width="80" height="60"></rect><rect class="blind" id="b1" x="80" y="125" width="80" height="0"></rect><rect class="glass" x="260" y="125" width="80" height="60"></rect><rect class="blind" id="b2" x="260" y="125" width="80" height="0"></rect><rect class="glass" x="65" y="235" width="80" height="70"></rect><rect class="blind" id="b3" x="65" y="235" width="80" height="0"></rect><rect class="glass" x="285" y="235" width="80" height="70"></rect><rect class="blind" id="b4" x="285" y="235" width="80" height="0"></rect>
-<rect class="lamp" x="121" y="102" width="18" height="7" rx="3"></rect><rect class="lamp" x="301" y="102" width="18" height="7" rx="3"></rect>
-<rect class="lamp" x="134" y="212" width="18" height="7" rx="3"></rect><rect class="lamp" x="314" y="212" width="18" height="7" rx="3"></rect>
+<rect class="sky" x="0" y="0" width="680" height="390" rx="12"/>
+<circle class="sun" cx="610" cy="48" r="22"/><circle class="moon" cx="610" cy="48" r="18"/>
+<rect class="lawn" x="0" y="330" width="680" height="60"/>
+<rect x="622" y="262" width="8" height="68" fill="var(--ink)" opacity=".7"/><circle class="leaf" cx="626" cy="250" r="34"/>
+<rect class="wall" x="40" y="100" width="360" height="230"/>
+<line x1="40" y1="210" x2="400" y2="210" stroke="var(--ink)" stroke-width="2.5"/><line x1="220" y1="100" x2="220" y2="210" stroke="var(--ink)" stroke-width="2.5"/>
+<rect class="wall" x="400" y="215" width="170" height="115"/>
+<rect class="roof" x="30" y="88" width="380" height="12"/><rect class="roof" x="395" y="203" width="185" height="12"/>
+<rect class="panel" x="70" y="72" width="62" height="14" rx="2"/><rect class="panel" x="140" y="72" width="62" height="14" rx="2"/><rect class="panel" x="210" y="72" width="62" height="14" rx="2"/><rect class="panel" x="280" y="72" width="62" height="14" rx="2"/><rect class="panel" x="425" y="187" width="62" height="14" rx="2"/><rect class="panel" x="495" y="187" width="62" height="14" rx="2"/>
+<rect class="glow" x="40" y="100" width="180" height="110"/><rect class="glow" x="220" y="100" width="180" height="110"/>
+<rect class="glow" x="40" y="210" width="207" height="120"/><rect class="glow" x="247" y="210" width="153" height="120"/>
+<rect class="glass" x="80" y="125" width="80" height="60"/><rect class="blind" id="b1" x="80" y="125" width="80" height="0"/><rect class="glass" x="260" y="125" width="80" height="60"/><rect class="blind" id="b2" x="260" y="125" width="80" height="0"/><rect class="glass" x="65" y="235" width="80" height="70"/><rect class="blind" id="b3" x="65" y="235" width="80" height="0"/><rect class="glass" x="285" y="235" width="80" height="70"/><rect class="blind" id="b4" x="285" y="235" width="80" height="0"/>
+<rect class="lamp" x="121" y="102" width="18" height="7" rx="3"/><rect class="lamp" x="301" y="102" width="18" height="7" rx="3"/>
+<rect class="lamp" x="134" y="212" width="18" height="7" rx="3"/><rect class="lamp" x="314" y="212" width="18" height="7" rx="3"/>
 <text x="48" y="202">Quarto</text><text x="228" y="202">Escritório</text><text x="48" y="322">Sala</text><text x="287" y="229">Cozinha</text>
-<rect class="tv" x="165" y="262" width="50" height="30" rx="3"></rect><text class="note" x="170" y="255">♪ ♫</text>
-<path class="heat" d="M180 205 q5 -9 0 -18 M192 205 q5 -9 0 -18 M204 205 q5 -9 0 -18"></path>
-<path class="heat" d="M170 318 q5 -9 0 -18 M182 318 q5 -9 0 -18 M194 318 q5 -9 0 -18"></path>
-<path class="heat" d="M375 318 q5 -9 0 -18 M385 318 q5 -9 0 -18"></path>
-<rect x="250" y="250" width="30" height="80" fill="var(--ink)"></rect><circle cx="272" cy="292" r="2.5" fill="var(--glow)"></circle>
-<circle class="shield" cx="265" cy="238" r="9"></circle><path d="M260 238 l4 4 l7 -8" fill="none" stroke="var(--bg)" stroke-width="2"></path>
-<rect x="378" y="214" width="16" height="8" rx="2" fill="var(--ink)"></rect><circle class="cam" cx="381" cy="218" r="2.5"></circle>
+<rect class="tv" x="165" y="262" width="50" height="30" rx="3"/><text class="note" x="170" y="255">♪ ♫</text>
+<path class="heat" d="M180 205 q5 -9 0 -18 M192 205 q5 -9 0 -18 M204 205 q5 -9 0 -18"/>
+<path class="heat" d="M170 318 q5 -9 0 -18 M182 318 q5 -9 0 -18 M194 318 q5 -9 0 -18"/>
+<path class="heat" d="M375 318 q5 -9 0 -18 M385 318 q5 -9 0 -18"/>
+<rect x="250" y="250" width="30" height="80" fill="var(--ink)"/><circle cx="272" cy="292" r="2.5" fill="var(--glow)"/>
+<circle class="shield" cx="265" cy="238" r="9"/><path d="M260 238 l4 4 l7 -8" fill="none" stroke="var(--bg)" stroke-width="2"/>
+<rect x="378" y="214" width="16" height="8" rx="2" fill="var(--ink)"/><circle class="cam" cx="381" cy="218" r="2.5"/>
 <text x="426" y="244">Garagem</text>
-<polygon class="bolt" points="527,222 519,236 525,236 521,248 533,232 526,232"></polygon>
-<g class="carg"><rect class="car" x="438" y="303" width="102" height="21" rx="7"></rect><path class="car" d="M456 303 L466 289 Q469 286 474 286 L506 286 Q511 286 514 289 L524 303 Z"></path><path class="cgl" d="M462 302 L470 290 L486 290 L486 302 Z M491 302 L491 290 L506 290 L514 302 Z"></path><rect x="535" y="308" width="5" height="5" rx="2" fill="#FFE08A"></rect><rect x="438" y="308" width="4" height="5" rx="2" fill="#E5484D"></rect><circle cx="458" cy="322" r="7" fill="var(--ink)"></circle><circle cx="458" cy="322" r="3" fill="var(--line)"></circle><circle cx="520" cy="322" r="7" fill="var(--ink)"></circle><circle cx="520" cy="322" r="3" fill="var(--line)"></circle></g><path class="cab" d="M556 286 Q548 300 540 311"></path>
-<rect x="556" y="268" width="10" height="24" rx="3" fill="var(--ink)"></rect><circle class="led" cx="561" cy="275" r="2.5"></circle>
-<rect class="gdoor" id="gd" x="420" y="250" width="130" height="80"></rect>
-<g class="gl"><line x1="420" y1="272" x2="550" y2="272"></line><line x1="420" y1="294" x2="550" y2="294"></line><line x1="420" y1="314" x2="550" y2="314"></line></g>
-<g class="spray"><rect x="108" y="335" width="4" height="6" fill="var(--ink)"></rect><path d="M110 337 q-14 -18 -28 -2 M110 337 q14 -18 28 -2 M110 337 q0 -26 0 -22"></path></g><g class="spray"><rect x="198" y="335" width="4" height="6" fill="var(--ink)"></rect><path d="M200 337 q-14 -18 -28 -2 M200 337 q14 -18 28 -2 M200 337 q0 -26 0 -22"></path></g><g class="spray"><rect x="298" y="335" width="4" height="6" fill="var(--ink)"></rect><path d="M300 337 q-14 -18 -28 -2 M300 337 q14 -18 28 -2 M300 337 q0 -26 0 -22"></path></g><g class="spray"><rect x="468" y="335" width="4" height="6" fill="var(--ink)"></rect><path d="M470 337 q-14 -18 -28 -2 M470 337 q14 -18 28 -2 M470 337 q0 -26 0 -22"></path></g>
+<polygon class="bolt" points="527,222 519,236 525,236 521,248 533,232 526,232"/>
+<g class="carg"><rect class="car" x="438" y="303" width="102" height="21" rx="7"/><path class="car" d="M456 303 L466 289 Q469 286 474 286 L506 286 Q511 286 514 289 L524 303 Z"/><path class="cgl" d="M462 302 L470 290 L486 290 L486 302 Z M491 302 L491 290 L506 290 L514 302 Z"/><rect x="535" y="308" width="5" height="5" rx="2" fill="#FFE08A"/><rect x="438" y="308" width="4" height="5" rx="2" fill="#E5484D"/><circle cx="458" cy="322" r="7" fill="var(--ink)"/><circle cx="458" cy="322" r="3" fill="var(--line)"/><circle cx="520" cy="322" r="7" fill="var(--ink)"/><circle cx="520" cy="322" r="3" fill="var(--line)"/></g><path class="cab" d="M556 286 Q548 300 540 311"/>
+<rect x="556" y="268" width="10" height="24" rx="3" fill="var(--ink)"/><circle class="led" cx="561" cy="275" r="2.5"/>
+<rect class="gdoor" id="gd" x="420" y="250" width="130" height="80"/>
+<g class="gl"><line x1="420" y1="272" x2="550" y2="272"/><line x1="420" y1="294" x2="550" y2="294"/><line x1="420" y1="314" x2="550" y2="314"/></g>
+<g class="spray"><rect x="108" y="335" width="4" height="6" fill="var(--ink)"/><path d="M110 337 q-14 -18 -28 -2 M110 337 q14 -18 28 -2 M110 337 q0 -26 0 -22"/></g><g class="spray"><rect x="198" y="335" width="4" height="6" fill="var(--ink)"/><path d="M200 337 q-14 -18 -28 -2 M200 337 q14 -18 28 -2 M200 337 q0 -26 0 -22"/></g><g class="spray"><rect x="298" y="335" width="4" height="6" fill="var(--ink)"/><path d="M300 337 q-14 -18 -28 -2 M300 337 q14 -18 28 -2 M300 337 q0 -26 0 -22"/></g><g class="spray"><rect x="468" y="335" width="4" height="6" fill="var(--ink)"/><path d="M470 337 q-14 -18 -28 -2 M470 337 q14 -18 28 -2 M470 337 q0 -26 0 -22"/></g>
 </svg>
-      <div class="meter"><div><small>Consumo</small><b id="mc"></b></div><div><small>Produção solar</small><b id="mp"></b></div><div><small>Rede</small><b id="mn"></b></div></div>
+      <div class="meter"><div><small>Consumo</small><b id="mc">0,3 kW</b></div><div><small>Produção solar</small><b id="mp">0 kW</b></div><div><small>Rede</small><b id="mn"></b></div></div>
       <div class="scn" role="group" aria-label="Cenários"><button class="sc" type="button" data-s="bomdia">Bom dia</button><button class="sc" type="button" data-s="sair">Sair de casa</button><button class="sc" type="button" data-s="cinema">Cinema</button><button class="sc" type="button" data-s="noite">Boa noite</button><button class="sc" type="button" data-s="chegar">Cheguei a casa</button></div>
       <div class="controls" role="group" aria-label="Controlos da casa">
         <button class="tog" data-k="luz" aria-pressed="false">Luzes</button><button class="tog" data-k="est" aria-pressed="false">Estores</button><button class="tog" data-k="heat" aria-pressed="false">Aquecimento</button><button class="tog" data-k="seg" aria-pressed="false">Alarme</button><button class="tog" data-k="gar" aria-pressed="false">Garagem</button>
         <button class="tog" data-k="sol" aria-pressed="true">Painéis solares</button><button class="tog" data-k="car" aria-pressed="false">Carro elétrico</button><button class="tog" data-k="rega" aria-pressed="false">Rega</button><button class="tog" data-k="tv" aria-pressed="false">TV e música</button><button class="tog" data-k="noite" aria-pressed="false">Noite</button>
       </div>
-      <p class="status" id="status" aria-live="polite"></p>
+      <p class="status" id="status" aria-live="polite">Experimente: toque num botão para controlar a casa.</p>
     </div>
   </div>
 </div>
@@ -489,25 +499,25 @@ body.adm{padding-bottom:84px}
     </div>
     <div class="models">
       <article class="model">
-        <svg class="mh" viewBox="0 0 300 170" role="img" aria-label="Casa T2 com dois quartos, luzes e estores automáticos"><rect class="mh-sky" width="300" height="170" rx="10"></rect><circle class="mh-sun" cx="262" cy="30" r="13"></circle><circle class="mh-moon" cx="262" cy="30" r="10"></circle><circle class="mh-star" cx="40" cy="24" r="1.5"></circle><circle class="mh-star" cx="95" cy="40" r="1.5"></circle><circle class="mh-star" cx="150" cy="16" r="1.5"></circle><circle class="mh-star" cx="205" cy="34" r="1.5"></circle><rect class="mh-lawn" x="0" y="140" width="300" height="30"></rect><rect class="mh-wall" x="70" y="82" width="160" height="58"></rect><rect class="mh-roof" x="62" y="74" width="176" height="10"></rect><rect class="mh-gl" x="88" y="98" width="36" height="26"></rect><rect class="mh-bl" x="88" y="98" width="36" height="26"></rect><rect class="mh-gw" x="88" y="98" width="36" height="26"></rect><rect class="mh-gl" x="176" y="98" width="36" height="26"></rect><rect class="mh-bl" x="176" y="98" width="36" height="26"></rect><rect class="mh-gw" x="176" y="98" width="36" height="26"></rect><rect x="140" y="100" width="20" height="40" fill="var(--ink)"></rect><circle class="mh-lk" cx="150" cy="93" r="5"></circle><circle class="mh-leaf" cx="40" cy="128" r="13"></circle><circle class="mh-leaf" cx="266" cy="130" r="11"></circle></svg><p class="mhc"><span class="d"><b>Dia:</b> Estores abertos e luzes apagadas.</span><span class="n"><b>Noite:</b> Estores fechados, luzes acesas e porta trancada.</span></p><h3>iBuild Essencial</h3>
-        <div class="price" data-eur="165000">desde 165&nbsp;000 €</div>
+        <svg class="mh" viewBox="0 0 300 170" role="img" aria-label="Casa T2 com dois quartos, luzes e estores automáticos"><rect class="mh-sky" width="300" height="170" rx="10"/><circle class="mh-sun" cx="262" cy="30" r="13"/><circle class="mh-moon" cx="262" cy="30" r="10"/><circle class="mh-star" cx="40" cy="24" r="1.5"/><circle class="mh-star" cx="95" cy="40" r="1.5"/><circle class="mh-star" cx="150" cy="16" r="1.5"/><circle class="mh-star" cx="205" cy="34" r="1.5"/><rect class="mh-lawn" x="0" y="140" width="300" height="30"/><rect class="mh-wall" x="70" y="82" width="160" height="58"/><rect class="mh-roof" x="62" y="74" width="176" height="10"/><rect class="mh-gl" x="88" y="98" width="36" height="26"/><rect class="mh-bl" x="88" y="98" width="36" height="26"/><rect class="mh-gw" x="88" y="98" width="36" height="26"/><rect class="mh-gl" x="176" y="98" width="36" height="26"/><rect class="mh-bl" x="176" y="98" width="36" height="26"/><rect class="mh-gw" x="176" y="98" width="36" height="26"/><rect x="140" y="100" width="20" height="40" fill="var(--ink)"/><circle class="mh-lk" cx="150" cy="93" r="5"/><circle class="mh-leaf" cx="40" cy="128" r="13"/><circle class="mh-leaf" cx="266" cy="130" r="11"/></svg><p class="mhc"><span class="d"><b>Dia:</b> Estores abertos e luzes apagadas.</span><span class="n"><b>Noite:</b> Estores fechados, luzes acesas e porta trancada.</span></p><h3>iBuild Essencial</h3>
+        <div class="price" data-eur="165000">desde 165 000 €</div>
         <ul><li>Tipologia T2, 95 m²</li><li>Luzes e estores automáticos</li><li>Termóstato inteligente</li><li>Fechadura digital</li></ul>
         <button class="btn alt more" type="button" data-m="ess">Saber mais</button>
       </article>
       <article class="model big">
-        <svg class="mh" viewBox="0 0 300 170" role="img" aria-label="Casa T3 com três quartos, câmara e pré-instalação solar"><rect class="mh-sky" width="300" height="170" rx="10"></rect><circle class="mh-sun" cx="262" cy="30" r="13"></circle><circle class="mh-moon" cx="262" cy="30" r="10"></circle><circle class="mh-star" cx="40" cy="24" r="1.5"></circle><circle class="mh-star" cx="95" cy="40" r="1.5"></circle><circle class="mh-star" cx="150" cy="16" r="1.5"></circle><circle class="mh-star" cx="205" cy="34" r="1.5"></circle><rect class="mh-lawn" x="0" y="140" width="300" height="30"></rect><rect class="mh-wall" x="40" y="80" width="210" height="60"></rect><rect class="mh-roof" x="32" y="72" width="226" height="10"></rect><g class="mh-pre"><rect x="50" y="61" width="28" height="9"></rect><rect x="84" y="61" width="28" height="9"></rect><rect x="118" y="61" width="28" height="9"></rect></g><rect class="mh-gl" x="56" y="96" width="34" height="28"></rect><rect class="mh-bl" x="56" y="96" width="34" height="28"></rect><rect class="mh-gw" x="56" y="96" width="34" height="28"></rect><rect class="mh-gl" x="104" y="96" width="34" height="28"></rect><rect class="mh-bl" x="104" y="96" width="34" height="28"></rect><rect class="mh-gw" x="104" y="96" width="34" height="28"></rect><rect class="mh-gl" x="190" y="96" width="34" height="28"></rect><rect class="mh-bl" x="190" y="96" width="34" height="28"></rect><rect class="mh-gw" x="190" y="96" width="34" height="28"></rect><rect x="150" y="100" width="20" height="40" fill="var(--ink)"></rect><circle class="mh-lk" cx="160" cy="93" r="5"></circle><rect x="234" y="86" width="12" height="6" rx="2" fill="var(--ink)"></rect><circle class="mh-led" cx="237" cy="89" r="2"></circle><path class="mh-hw" d="M108 136 q4 -6 0 -12 M118 136 q4 -6 0 -12 M128 136 q4 -6 0 -12 M194 136 q4 -6 0 -12 M204 136 q4 -6 0 -12 M214 136 q4 -6 0 -12"></path><circle class="mh-leaf" cx="22" cy="130" r="12"></circle><circle class="mh-leaf" cx="278" cy="132" r="9"></circle></svg><p class="mhc"><span class="d"><b>Dia:</b> Estores abertos e alarme desligado.</span><span class="n"><b>Noite:</b> Estores fechados, alarme ativo, câmara a vigiar e quartos aquecidos.</span></p><h3>iBuild Conforto</h3>
-        <div class="price" data-eur="235000">desde 235&nbsp;000 €</div>
+        <svg class="mh" viewBox="0 0 300 170" role="img" aria-label="Casa T3 com três quartos, câmara e pré-instalação solar"><rect class="mh-sky" width="300" height="170" rx="10"/><circle class="mh-sun" cx="262" cy="30" r="13"/><circle class="mh-moon" cx="262" cy="30" r="10"/><circle class="mh-star" cx="40" cy="24" r="1.5"/><circle class="mh-star" cx="95" cy="40" r="1.5"/><circle class="mh-star" cx="150" cy="16" r="1.5"/><circle class="mh-star" cx="205" cy="34" r="1.5"/><rect class="mh-lawn" x="0" y="140" width="300" height="30"/><rect class="mh-wall" x="40" y="80" width="210" height="60"/><rect class="mh-roof" x="32" y="72" width="226" height="10"/><g class="mh-pre"><rect x="50" y="61" width="28" height="9"/><rect x="84" y="61" width="28" height="9"/><rect x="118" y="61" width="28" height="9"/></g><rect class="mh-gl" x="56" y="96" width="34" height="28"/><rect class="mh-bl" x="56" y="96" width="34" height="28"/><rect class="mh-gw" x="56" y="96" width="34" height="28"/><rect class="mh-gl" x="104" y="96" width="34" height="28"/><rect class="mh-bl" x="104" y="96" width="34" height="28"/><rect class="mh-gw" x="104" y="96" width="34" height="28"/><rect class="mh-gl" x="190" y="96" width="34" height="28"/><rect class="mh-bl" x="190" y="96" width="34" height="28"/><rect class="mh-gw" x="190" y="96" width="34" height="28"/><rect x="150" y="100" width="20" height="40" fill="var(--ink)"/><circle class="mh-lk" cx="160" cy="93" r="5"/><rect x="234" y="86" width="12" height="6" rx="2" fill="var(--ink)"/><circle class="mh-led" cx="237" cy="89" r="2"/><path class="mh-hw" d="M108 136 q4 -6 0 -12 M118 136 q4 -6 0 -12 M128 136 q4 -6 0 -12 M194 136 q4 -6 0 -12 M204 136 q4 -6 0 -12 M214 136 q4 -6 0 -12"/><circle class="mh-leaf" cx="22" cy="130" r="12"/><circle class="mh-leaf" cx="278" cy="132" r="9"/></svg><p class="mhc"><span class="d"><b>Dia:</b> Estores abertos e alarme desligado.</span><span class="n"><b>Noite:</b> Estores fechados, alarme ativo, câmara a vigiar e quartos aquecidos.</span></p><h3>iBuild Conforto</h3>
+        <div class="price" data-eur="235000">desde 235 000 €</div>
         <ul><li>Tipologia T3, 140 m²</li><li>Climatização por divisão</li><li>Câmaras e alarme ligado ao telemóvel</li><li>Pré-instalação para painéis solares</li></ul>
         <button class="btn more" type="button" data-m="con">Saber mais</button>
       </article>
       <article class="model">
-        <svg class="mh" viewBox="0 0 300 170" role="img" aria-label="Casa T4 com dois pisos, painéis solares e carro elétrico"><rect class="mh-sky" width="300" height="170" rx="10"></rect><circle class="mh-sun" cx="262" cy="30" r="13"></circle><circle class="mh-moon" cx="262" cy="30" r="10"></circle><circle class="mh-star" cx="40" cy="24" r="1.5"></circle><circle class="mh-star" cx="95" cy="40" r="1.5"></circle><circle class="mh-star" cx="150" cy="16" r="1.5"></circle><circle class="mh-star" cx="205" cy="34" r="1.5"></circle><rect class="mh-lawn" x="0" y="140" width="300" height="30"></rect><rect class="mh-wall" x="44" y="42" width="142" height="98"></rect><line x1="44" y1="90" x2="186" y2="90" stroke="var(--ink)" stroke-width="2"></line><rect class="mh-roof" x="36" y="34" width="158" height="8"></rect><rect class="mh-pn" x="46" y="24" width="28" height="9"></rect><rect class="mh-pn" x="78" y="24" width="28" height="9"></rect><rect class="mh-pn" x="110" y="24" width="28" height="9"></rect><rect class="mh-pn" x="142" y="24" width="28" height="9"></rect><rect class="mh-pn" x="196" y="91" width="34" height="9"></rect><rect class="mh-pn" x="238" y="91" width="34" height="9"></rect><rect class="mh-gl" x="62" y="54" width="38" height="26"></rect><rect class="mh-bl" x="62" y="54" width="38" height="26"></rect><rect class="mh-gw" x="62" y="54" width="38" height="26"></rect><rect class="mh-gl" x="130" y="54" width="38" height="26"></rect><rect class="mh-bl" x="130" y="54" width="38" height="26"></rect><rect class="mh-gw" x="130" y="54" width="38" height="26"></rect><rect class="mh-gl" x="58" y="104" width="34" height="26"></rect><rect class="mh-bl" x="58" y="104" width="34" height="26"></rect><rect class="mh-gw" x="58" y="104" width="34" height="26"></rect><rect class="mh-gl" x="134" y="104" width="34" height="26"></rect><rect class="mh-bl" x="134" y="104" width="34" height="26"></rect><rect class="mh-gw" x="134" y="104" width="34" height="26"></rect><rect x="104" y="100" width="18" height="40" fill="var(--ink)"></rect><circle class="mh-lk" cx="113" cy="95" r="4"></circle><rect class="mh-roof" x="190" y="100" width="90" height="6"></rect><line x1="194" y1="106" x2="194" y2="140" stroke="var(--ink)" stroke-width="3"></line><line x1="276" y1="106" x2="276" y2="140" stroke="var(--ink)" stroke-width="3"></line><rect class="mh-car" x="204" y="122" width="64" height="13" rx="5"></rect><path class="mh-car" d="M214 122 L220 112 Q222 110 225 110 L247 110 Q250 110 252 112 L258 122 Z"></path><path class="mh-cgl" d="M219 121 L224 113 L235 113 L235 121 Z M239 121 L239 113 L248 113 L253 121 Z"></path><circle cx="216" cy="135" r="5" fill="var(--ink)"></circle><circle cx="216" cy="135" r="2" fill="var(--line)"></circle><circle cx="256" cy="135" r="5" fill="var(--ink)"></circle><circle cx="256" cy="135" r="2" fill="var(--line)"></circle><rect x="272" y="108" width="6" height="18" rx="2" fill="var(--ink)"></rect><circle class="mh-gled" cx="275" cy="113" r="2"></circle><path class="mh-cab" d="M275 122 Q272 128 268 128"></path><polygon class="mh-chg" points="288,98 282,110 286,110 283,121 292,106 288,106"></polygon><path class="mh-ray" d="M250 36 Q210 46 170 34"></path><path class="mh-ray" d="M258 44 Q244 70 236 90"></path><circle class="mh-leaf" cx="22" cy="130" r="12"></circle></svg><p class="mhc"><span class="d"><b>Dia:</b> Os painéis solares produzem a energia que a casa usa.</span><span class="n"><b>Noite:</b> Luzes e estores automáticos, alarme ativo e carro a carregar.</span></p><h3>iBuild Premium</h3>
-        <div class="price" data-eur="340000">desde 340&nbsp;000 €</div>
+        <svg class="mh" viewBox="0 0 300 170" role="img" aria-label="Casa T4 com dois pisos, painéis solares e carro elétrico"><rect class="mh-sky" width="300" height="170" rx="10"/><circle class="mh-sun" cx="262" cy="30" r="13"/><circle class="mh-moon" cx="262" cy="30" r="10"/><circle class="mh-star" cx="40" cy="24" r="1.5"/><circle class="mh-star" cx="95" cy="40" r="1.5"/><circle class="mh-star" cx="150" cy="16" r="1.5"/><circle class="mh-star" cx="205" cy="34" r="1.5"/><rect class="mh-lawn" x="0" y="140" width="300" height="30"/><rect class="mh-wall" x="44" y="42" width="142" height="98"/><line x1="44" y1="90" x2="186" y2="90" stroke="var(--ink)" stroke-width="2"/><rect class="mh-roof" x="36" y="34" width="158" height="8"/><rect class="mh-pn" x="46" y="24" width="28" height="9"/><rect class="mh-pn" x="78" y="24" width="28" height="9"/><rect class="mh-pn" x="110" y="24" width="28" height="9"/><rect class="mh-pn" x="142" y="24" width="28" height="9"/><rect class="mh-pn" x="196" y="91" width="34" height="9"/><rect class="mh-pn" x="238" y="91" width="34" height="9"/><rect class="mh-gl" x="62" y="54" width="38" height="26"/><rect class="mh-bl" x="62" y="54" width="38" height="26"/><rect class="mh-gw" x="62" y="54" width="38" height="26"/><rect class="mh-gl" x="130" y="54" width="38" height="26"/><rect class="mh-bl" x="130" y="54" width="38" height="26"/><rect class="mh-gw" x="130" y="54" width="38" height="26"/><rect class="mh-gl" x="58" y="104" width="34" height="26"/><rect class="mh-bl" x="58" y="104" width="34" height="26"/><rect class="mh-gw" x="58" y="104" width="34" height="26"/><rect class="mh-gl" x="134" y="104" width="34" height="26"/><rect class="mh-bl" x="134" y="104" width="34" height="26"/><rect class="mh-gw" x="134" y="104" width="34" height="26"/><rect x="104" y="100" width="18" height="40" fill="var(--ink)"/><circle class="mh-lk" cx="113" cy="95" r="4"/><rect class="mh-roof" x="190" y="100" width="90" height="6"/><line x1="194" y1="106" x2="194" y2="140" stroke="var(--ink)" stroke-width="3"/><line x1="276" y1="106" x2="276" y2="140" stroke="var(--ink)" stroke-width="3"/><rect class="mh-car" x="204" y="122" width="64" height="13" rx="5"/><path class="mh-car" d="M214 122 L220 112 Q222 110 225 110 L247 110 Q250 110 252 112 L258 122 Z"/><path class="mh-cgl" d="M219 121 L224 113 L235 113 L235 121 Z M239 121 L239 113 L248 113 L253 121 Z"/><circle cx="216" cy="135" r="5" fill="var(--ink)"/><circle cx="216" cy="135" r="2" fill="var(--line)"/><circle cx="256" cy="135" r="5" fill="var(--ink)"/><circle cx="256" cy="135" r="2" fill="var(--line)"/><rect x="272" y="108" width="6" height="18" rx="2" fill="var(--ink)"/><circle class="mh-gled" cx="275" cy="113" r="2"/><path class="mh-cab" d="M275 122 Q272 128 268 128"/><polygon class="mh-chg" points="288,98 282,110 286,110 283,121 292,106 288,106"/><path class="mh-ray" d="M250 36 Q210 46 170 34"/><path class="mh-ray" d="M258 44 Q244 70 236 90"/><circle class="mh-leaf" cx="22" cy="130" r="12"/></svg><p class="mhc"><span class="d"><b>Dia:</b> Os painéis solares produzem a energia que a casa usa.</span><span class="n"><b>Noite:</b> Luzes e estores automáticos, alarme ativo e carro a carregar.</span></p><h3>iBuild Premium</h3>
+        <div class="price" data-eur="340000">desde 340 000 €</div>
         <ul><li>Tipologia T4, 200 m²</li><li>Painéis solares e carregador elétrico</li><li>Som e imagem em toda a casa</li><li>Controlo por voz completo</li></ul>
         <button class="btn alt more" type="button" data-m="pre">Saber mais</button>
       </article>
     </div>
-  <div class="cmpbox"><h3 class="cmph">Compare os modelos</h3><div class="cmpw"><table class="cmp"><thead><tr><th scope="col"><span class="sr">Característica</span></th><th scope="col">iBuild Essencial</th><th scope="col" class="hl">iBuild Conforto<span class="bdg">Mais escolhido</span></th><th scope="col">iBuild Premium</th></tr></thead><tbody><tr><th scope="row">Quartos</th><td>2</td><td class="hl">3</td><td>4</td></tr><tr><th scope="row">Área</th><td>95 m²</td><td class="hl">140 m²</td><td>200 m²</td></tr><tr><th scope="row">Pisos</th><td>1</td><td class="hl">1</td><td>2</td></tr><tr><th scope="row">Preço desde</th><td class="cmp-price" data-i="0">165&nbsp;000 €</td><td class="cmp-price hl" data-i="1">235&nbsp;000 €</td><td class="cmp-price" data-i="2">340&nbsp;000 €</td></tr><tr><th scope="row">Luzes e estores automáticos</th><td class="y" aria-label="Incluído">✓</td><td class="y hl" aria-label="Incluído">✓</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Fechadura digital</th><td class="y" aria-label="Incluído">✓</td><td class="y hl" aria-label="Incluído">✓</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Climatização</th><td>Termóstato único</td><td class="hl">Por divisão</td><td>Por divisão</td></tr><tr><th scope="row">Câmaras e alarme</th><td class="no" aria-label="Não incluído">—</td><td class="y hl" aria-label="Incluído">✓</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Pré-instalação solar</th><td class="no" aria-label="Não incluído">—</td><td class="y hl" aria-label="Incluído">✓</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Painéis solares</th><td class="no" aria-label="Não incluído">—</td><td class="no hl" aria-label="Não incluído">—</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Carregador de carro elétrico</th><td class="no" aria-label="Não incluído">—</td><td class="no hl" aria-label="Não incluído">—</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Som e imagem em toda a casa</th><td class="no" aria-label="Não incluído">—</td><td class="no hl" aria-label="Não incluído">—</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Controlo por voz completo</th><td class="no" aria-label="Não incluído">—</td><td class="no hl" aria-label="Não incluído">—</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row"><span class="sr">Orçamento</span></th><td><a class="btn alt" href="#orcamento">Simular orçamento</a></td><td class="hl"><a class="btn" href="#orcamento">Simular orçamento</a></td><td><a class="btn alt" href="#orcamento">Simular orçamento</a></td></tr></tbody></table></div></div>
+  <div class="cmpbox"><h3 class="cmph">Compare os modelos</h3><div class="cmpw"><table class="cmp"><thead><tr><th scope="col"><span class="sr">Característica</span></th><th scope="col">iBuild Essencial</th><th scope="col" class="hl">iBuild Conforto<span class="bdg">Mais escolhido</span></th><th scope="col">iBuild Premium</th></tr></thead><tbody><tr><th scope="row">Quartos</th><td>2</td><td class="hl">3</td><td>4</td></tr><tr><th scope="row">Área</th><td>95 m²</td><td class="hl">140 m²</td><td>200 m²</td></tr><tr><th scope="row">Pisos</th><td>1</td><td class="hl">1</td><td>2</td></tr><tr><th scope="row">Preço desde</th><td class="cmp-price" data-i="0"></td><td class="cmp-price hl" data-i="1"></td><td class="cmp-price" data-i="2"></td></tr><tr><th scope="row">Luzes e estores automáticos</th><td class="y" aria-label="Incluído">✓</td><td class="y hl" aria-label="Incluído">✓</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Fechadura digital</th><td class="y" aria-label="Incluído">✓</td><td class="y hl" aria-label="Incluído">✓</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Climatização</th><td>Termóstato único</td><td class="hl">Por divisão</td><td>Por divisão</td></tr><tr><th scope="row">Câmaras e alarme</th><td class="no" aria-label="Não incluído">—</td><td class="y hl" aria-label="Incluído">✓</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Pré-instalação solar</th><td class="no" aria-label="Não incluído">—</td><td class="y hl" aria-label="Incluído">✓</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Painéis solares</th><td class="no" aria-label="Não incluído">—</td><td class="no hl" aria-label="Não incluído">—</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Carregador de carro elétrico</th><td class="no" aria-label="Não incluído">—</td><td class="no hl" aria-label="Não incluído">—</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Som e imagem em toda a casa</th><td class="no" aria-label="Não incluído">—</td><td class="no hl" aria-label="Não incluído">—</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row">Controlo por voz completo</th><td class="no" aria-label="Não incluído">—</td><td class="no hl" aria-label="Não incluído">—</td><td class="y" aria-label="Incluído">✓</td></tr><tr><th scope="row"><span class="sr">Orçamento</span></th><td><a class="btn alt" href="#orcamento">Simular orçamento</a></td><td class="hl"><a class="btn" href="#orcamento">Simular orçamento</a></td><td><a class="btn alt" href="#orcamento">Simular orçamento</a></td></tr></tbody></table></div></div>
   </div>
 </section>
 
@@ -520,9 +530,9 @@ body.adm{padding-bottom:84px}
     <div class="calc">
       <div class="qsteps">
         <div class="qcard"><h3><i>1</i>O seu projeto</h3>
-          <div class="qf"><span class="ql2">Tipo de projeto</span><div class="chips"><label><input type="radio" name="qt" value="novo" checked=""><span>Casa nova</span></label><label><input type="radio" name="qt" value="exist"><span>Casa já existente</span></label></div></div>
-          <div class="qf"><label for="q-tip">Tipologia</label><select id="q-tip"><option value="1">T1</option><option value="2">T2</option><option value="3" selected="">T3</option><option value="4">T4</option><option value="5">T5</option></select></div>
-          <div class="qf"><span class="ql2">Acabamento dos equipamentos</span><div class="chips"><label><input type="radio" name="qa" value="ess"><span>Essencial</span></label><label><input type="radio" name="qa" value="std" checked=""><span>Standard</span></label><label><input type="radio" name="qa" value="pre"><span>Premium</span></label></div></div>
+          <div class="qf"><span class="ql2">Tipo de projeto</span><div class="chips"><label><input type="radio" name="qt" value="novo" checked><span>Casa nova</span></label><label><input type="radio" name="qt" value="exist"><span>Casa já existente</span></label></div></div>
+          <div class="qf"><label for="q-tip">Tipologia</label><select id="q-tip"><option value="1">T1</option><option value="2">T2</option><option value="3" selected>T3</option><option value="4">T4</option><option value="5">T5</option></select></div>
+          <div class="qf"><span class="ql2">Acabamento dos equipamentos</span><div class="chips"><label><input type="radio" name="qa" value="ess"><span>Essencial</span></label><label><input type="radio" name="qa" value="std" checked><span>Standard</span></label><label><input type="radio" name="qa" value="pre"><span>Premium</span></label></div></div>
           <div class="qf"><span class="ql2">Ponto de partida</span><div class="chips"><button class="qp1" type="button" data-p="ess">iBuild Essencial</button><button class="qp1" type="button" data-p="con">iBuild Conforto</button><button class="qp1" type="button" data-p="pre">iBuild Premium</button><button class="qp1" type="button" data-p="zero">Limpar</button></div></div>
         </div>
         <div class="qcard"><h3><i>2</i>Serviços</h3><div id="qrows"></div></div>
@@ -537,7 +547,7 @@ body.adm{padding-bottom:84px}
       <div class="sum">
         <h3>O seu orçamento</h3>
         <div id="qres" aria-live="polite"></div>
-        <button class="btn" id="qsend" type="button" disabled="">Pedir este orçamento</button>
+        <button class="btn" id="qsend" type="button" disabled>Pedir este orçamento</button>
         <p class="note">Valores estimados para Portugal continental, com IVA e instalação incluídos. A poupança e a mensalidade são indicativas (com juros ilustrativos). O preço final é confirmado depois de visitarmos a casa.</p>
       </div>
     </div>
@@ -630,18 +640,18 @@ body.adm{padding-bottom:84px}
       <ol class="vsteps"><li><b>Escolha o dia e a hora</b><span>De segunda a sexta, das 9h às 18h.</span></li><li><b>Confirmamos por email</b><span>Respondemos em 1 dia útil.</span></li><li><b>Visita de cerca de 1 hora</b><span>Medimos, ouvimos as suas ideias e ficamos com tudo para o orçamento final.</span></li></ol>
     </div>
     <form id="vform" class="vcard" name="visita" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
-      <input type="hidden" name="form-name" value="visita"><p hidden=""><label>Não preencha: <input name="bot-field"></label></p>
-      <div class="field"><span class="ql2">Tipo de visita</span><div class="chips"><label><input type="radio" name="tipo" value="casa" checked=""><span>Em casa</span></label><label><input type="radio" name="tipo" value="video"><span>Por videochamada</span></label></div></div>
-      <div class="field"><label for="v-date">Dia</label><input type="date" id="v-date" name="data" required="" min="2026-12-03" max="2027-03-02"></div>
-      <div class="field"><span class="ql2">Hora</span><div class="chips"><label><input type="radio" name="hora" value="09:00" required=""><span>09:00</span></label><label><input type="radio" name="hora" value="10:00" required=""><span>10:00</span></label><label><input type="radio" name="hora" value="11:00" required=""><span>11:00</span></label><label><input type="radio" name="hora" value="14:00" required=""><span>14:00</span></label><label><input type="radio" name="hora" value="15:00" required=""><span>15:00</span></label><label><input type="radio" name="hora" value="16:00" required=""><span>16:00</span></label><label><input type="radio" name="hora" value="17:00" required=""><span>17:00</span></label></div></div>
-      <div class="field"><label for="v-n">Nome</label><input id="v-n" name="nome" required="" autocomplete="name"></div>
-      <div class="vrow"><div class="field"><label for="v-e">Email</label><input id="v-e" name="email" type="email" required="" autocomplete="email"></div><div class="field"><label for="v-t">Telefone</label><input id="v-t" name="telefone" type="tel" autocomplete="tel"></div></div>
+      <input type="hidden" name="form-name" value="visita"><p hidden><label>Não preencha: <input name="bot-field"></label></p>
+      <div class="field"><span class="ql2">Tipo de visita</span><div class="chips"><label><input type="radio" name="tipo" value="casa" checked><span>Em casa</span></label><label><input type="radio" name="tipo" value="video"><span>Por videochamada</span></label></div></div>
+      <div class="field"><label for="v-date">Dia</label><input type="date" id="v-date" name="data" required></div>
+      <div class="field"><span class="ql2">Hora</span><div class="chips"><label><input type="radio" name="hora" value="09:00" required><span>09:00</span></label><label><input type="radio" name="hora" value="10:00" required><span>10:00</span></label><label><input type="radio" name="hora" value="11:00" required><span>11:00</span></label><label><input type="radio" name="hora" value="14:00" required><span>14:00</span></label><label><input type="radio" name="hora" value="15:00" required><span>15:00</span></label><label><input type="radio" name="hora" value="16:00" required><span>16:00</span></label><label><input type="radio" name="hora" value="17:00" required><span>17:00</span></label></div></div>
+      <div class="field"><label for="v-n">Nome</label><input id="v-n" name="nome" required autocomplete="name"></div>
+      <div class="vrow"><div class="field"><label for="v-e">Email</label><input id="v-e" name="email" type="email" required autocomplete="email"></div><div class="field"><label for="v-t">Telefone</label><input id="v-t" name="telefone" type="tel" autocomplete="tel"></div></div>
       <div class="field"><label for="v-l">Localidade</label><input id="v-l" name="localidade" autocomplete="address-level2"></div>
       <div class="field"><label for="v-m">Notas (opcional)</label><textarea id="v-m" name="notas"></textarea></div>
-      <label class="chk"><input type="checkbox" name="consentimento" required=""> Aceito que a iBuild use os meus dados apenas para responder a este pedido. <a href="#" id="plink3">Política de privacidade</a></label>
+      <label class="chk"><input type="checkbox" name="consentimento" required> Aceito que a iBuild use os meus dados apenas para responder a este pedido. <a href="#" id="plink3">Política de privacidade</a></label>
       <button class="btn" type="submit">Pedir visita</button>
-      <div class="ok" id="vok" hidden="" role="status"></div>
-      <button class="btn alt" type="button" id="vics" hidden="" style="margin-top:.75rem">Adicionar ao calendário</button>
+      <div class="ok" id="vok" hidden role="status"></div>
+      <button class="btn alt" type="button" id="vics" hidden style="margin-top:.75rem">Adicionar ao calendário</button>
     </form>
   </div>
 </section>
@@ -657,15 +667,15 @@ body.adm{padding-bottom:84px}
     </div>
     <form id="cform" name="contacto" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="contacto">
-      <p hidden=""><label>Não preencha: <input name="bot-field"></label></p>
-      <div class="field"><label for="n">Nome</label><input id="n" name="nome" autocomplete="name" required=""></div>
-      <div class="field"><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required=""></div>
+      <p hidden><label>Não preencha: <input name="bot-field"></label></p>
+      <div class="field"><label for="n">Nome</label><input id="n" name="nome" autocomplete="name" required></div>
+      <div class="field"><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
       <div class="field"><label for="t">Pretende</label>
         <select id="t" name="interesse"><option>Comprar uma casa automatizada</option><option>Automatizar a minha casa</option><option>Outro assunto</option></select></div>
       <div class="field"><label for="m">Mensagem</label><textarea id="m" name="mensagem"></textarea></div>
-      <label class="chk"><input type="checkbox" name="consentimento" required=""> Aceito que a iBuild use os meus dados apenas para responder a este pedido. <a href="#" id="plink2">Política de privacidade</a></label>
+      <label class="chk"><input type="checkbox" name="consentimento" required> Aceito que a iBuild use os meus dados apenas para responder a este pedido. <a href="#" id="plink2">Política de privacidade</a></label>
       <button class="btn" id="send" type="submit">Enviar pedido</button>
-      <div class="ok" id="ok" hidden="" role="status">Pedido enviado. Entramos em contacto em breve.</div>
+      <div class="ok" id="ok" hidden role="status">Pedido enviado. Entramos em contacto em breve.</div>
     </form>
   </div>
 </section>
@@ -679,33 +689,35 @@ body.adm{padding-bottom:84px}
 <h4>Para que usamos os dados</h4><p>Apenas para responder ao seu pedido de contacto ou de orçamento. Não vendemos os dados nem os partilhamos com terceiros para publicidade.</p>
 <h4>Durante quanto tempo guardamos</h4><p>O tempo necessário para tratar o seu pedido e, no máximo, 12 meses.</p>
 <h4>Onde ficam guardados</h4><p>Os pedidos dos formulários são recebidos através do serviço Formspree, que os guarda por nossa conta.</p>
-<div id="pv-stat" hidden=""><h4>Estatísticas de visitas</h4><p>Contamos as visitas ao site com o GoatCounter, que não usa cookies e não guarda dados pessoais.</p></div>
+<div id="pv-stat" hidden><h4>Estatísticas de visitas</h4><p>Contamos as visitas ao site com o GoatCounter, que não usa cookies e não guarda dados pessoais.</p></div>
 <h4>Os seus direitos</h4><p>Pode pedir o acesso, a correção ou o apagamento dos seus dados a qualquer momento, escrevendo para geral@ibuild.pt. Pode também apresentar queixa à Comissão Nacional de Proteção de Dados (CNPD).</p>
 <div class="dact"><button class="btn alt" type="button" id="px">Fechar</button></div></dialog>
 <dialog id="dlg" aria-labelledby="dt"><h3 id="dt"></h3><p id="di"></p><h4>Exemplo de um dia</h4><p id="dd"></p><h4>O que inclui</h4><ul id="dl"></ul><div class="dact"><a class="btn" href="#contacto" id="dgo">Pedir orçamento</a><button class="btn alt" type="button" id="dx">Fechar</button></div></dialog>
-<script type="application/json" id="site-data">{"calc":{"luz":120,"est":220,"ter":160,"cam":130,"fec":290,"ala":480,"por":950,"voz":90,"car":1100,"sol":5500},"base":290,"auth":{"salt":"2b11ab670c8963d1a743203bd0e3ddc3","iter":150000,"hash":"0d912259d7f3f3a477dca9aed0f0618e148ec93bfbe6a1aed1b39621c7497223"},"contact":{"email":"geral@ibuild.pt","phone":"+351 670 000 000","addr":"Portugal"},"D":{"ess":{"t":["iBuild Essencial","iBuild Essential"],"i":["Para quem quer começar a viver numa casa inteligente sem complicações. Tudo se controla numa única app.","For people who want to start living in a smart home without complications. Everything is controlled from a single app."],"d":["De manhã, ao sair de casa, um toque desliga as luzes, fecha os estores e tranca a porta. Ao fim do dia, o termóstato já aqueceu a casa quando chega.","In the morning, one tap turns off the lights, closes the blinds and locks the door as you leave. By the time you get home in the evening, the thermostat has already warmed the house."],"l":[["Luzes e estores controlados pelo telemóvel ou por horário","Lights and blinds controlled from your phone or on a schedule"],["Termóstato que aprende os seus horários e poupa energia","Thermostat that learns your routine and saves energy"],["Fechadura digital: abre com código ou telemóvel, sem chaves","Digital lock: opens with a code or your phone, no keys needed"],["Uma só app para controlar tudo","One app to control everything"]]},"con":{"t":["iBuild Conforto","iBuild Comfort"],"i":["O modelo mais completo para famílias: controlo por divisão e mais segurança.","The most complete model for families: room-by-room control and extra security."],"d":["À noite, o alarme ativa-se sozinho às 23h00 e as câmaras avisam o telemóvel se alguém se aproximar da porta. De manhã, o quarto aquece antes de acordar, enquanto a sala continua desligada.","At night, the alarm switches on by itself at 11 pm and the cameras alert your phone if someone approaches the door. In the morning the bedroom warms up before you wake, while the living room stays off."],"l":[["Cada divisão com a sua temperatura e horário","Each room with its own temperature and schedule"],["Câmaras e sensores de portas e janelas, com alertas no telemóvel","Cameras and door and window sensors, with alerts on your phone"],["Alarme que se ativa por horário ou quando todos saem","Alarm that switches on by schedule or when everyone leaves"],["Cablagem pronta para instalar painéis solares","Wiring ready for solar panels to be installed"]]},"pre":{"t":["iBuild Premium","iBuild Premium"],"i":["A casa que produz a sua própria energia e responde à sua voz.","The home that produces its own energy and responds to your voice."],"d":["Durante o dia, os painéis solares carregam o carro elétrico. À noite, diz “boa noite” e a casa apaga as luzes, tranca as portas e baixa os estores.","During the day, the solar panels charge the electric car. At night, you say “good night” and the house turns off the lights, locks the doors and lowers the blinds."],"l":[["Painéis solares com acompanhamento da produção em tempo real","Solar panels with real-time production tracking"],["Carregador para carro elétrico que aproveita a energia do sol","EV charger that uses energy from the sun"],["Música e televisão em todas as divisões","Music and TV in every room"],["Comandos de voz com Alexa, Google Home ou Apple Casa","Voice commands with Alexa, Google Home or Apple Home"]]}},"palette":{"id":"rosa","c":{"bg":"#FDF1F6","surface":"#F9DDE9","hero":"#F6CFE0","title":"#5C1535","ink":"#3D2431","muted":"#765165","line":"#EBC4D5","btn":"#A8305F","accent":"#9F315E"}},"formUrl":"https://formspree.io/f/xjywdwno","wa":{"on":false,"num":"","pt":"Olá! Gostava de saber mais sobre as casas e a domótica da iBuild.","en":"Hi! I would like to know more about iBuild homes and home automation."},"promos":[{"id":"p1","code":"NATAL10","type":"pct","value":10,"from":"2026-12-01","to":"2026-12-31","on":true,"pt":"Código aplicado: {DESCONTO} de desconto no orçamento.","en":"Code applied: {DESCONTO} off your quote."},{"id":"pmx61navo","code":"ADMIN","type":"pct","value":100,"from":"","to":"","on":true,"pt":"Código aplicado: {DESCONTO} de desconto no orçamento.","en":"Code applied: {DESCONTO} off your quote."}],"pop":{"on":true,"code":"p1","pt":"Natal na iBuild: use o código {CODIGO} e tenha {DESCONTO} de desconto no orçamento até {DATA}.","en":"Christmas at iBuild: use code {CODIGO} for {DESCONTO} off your quote until {DATA}."},"stats":{"code":""},"sched":{},"site":{"url":"","title":"","titleEn":"","desc":""},"banner":{"on":true,"pt":"Natal na iBuild: use o código NATAL10 e tenha 10 % de desconto no orçamento até 31/12/2026.","en":"Christmas at iBuild: use code NATAL10 for 10% off your quote until 31/12/2026.","from":"2026-12-01","to":"2026-12-31"}}</script>
-<a id="wa" hidden="" target="_blank" rel="noopener" aria-label="Falar por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"></path></svg></a>
-<dialog id="promo" aria-labelledby="pm-t"><h3 id="pm-t">Oferta especial de NATAL</h3><p id="pm-m"></p><div id="pm-c" class="pmc" hidden=""><code id="pm-code"></code><button type="button" class="btn alt" id="pm-copy">Copiar código</button></div><div class="dact"><button type="button" class="btn" id="pm-use">Usar no orçamento</button><button type="button" class="btn alt" id="pm-x">Fechar</button></div></dialog>
+<script type="application/json" id="site-data">{"calc": {"luz": 120, "est": 220, "ter": 160, "cam": 130, "fec": 290, "ala": 480, "por": 950, "voz": 90, "car": 1100, "sol": 5500}, "base": 290, "auth": {"salt": "2b11ab670c8963d1a743203bd0e3ddc3", "iter": 150000, "hash": "0d912259d7f3f3a477dca9aed0f0618e148ec93bfbe6a1aed1b39621c7497223"}, "contact": {"email": "geral@ibuild.pt", "phone": "+351 670 000 000", "addr": "Portugal"}, "D": {"ess": {"t": ["iBuild Essencial", "iBuild Essential"], "i": ["Para quem quer começar a viver numa casa inteligente sem complicações. Tudo se controla numa única app.", "For people who want to start living in a smart home without complications. Everything is controlled from a single app."], "d": ["De manhã, ao sair de casa, um toque desliga as luzes, fecha os estores e tranca a porta. Ao fim do dia, o termóstato já aqueceu a casa quando chega.", "In the morning, one tap turns off the lights, closes the blinds and locks the door as you leave. By the time you get home in the evening, the thermostat has already warmed the house."], "l": [["Luzes e estores controlados pelo telemóvel ou por horário", "Lights and blinds controlled from your phone or on a schedule"], ["Termóstato que aprende os seus horários e poupa energia", "Thermostat that learns your routine and saves energy"], ["Fechadura digital: abre com código ou telemóvel, sem chaves", "Digital lock: opens with a code or your phone, no keys needed"], ["Uma só app para controlar tudo", "One app to control everything"]]}, "con": {"t": ["iBuild Conforto", "iBuild Comfort"], "i": ["O modelo mais completo para famílias: controlo por divisão e mais segurança.", "The most complete model for families: room-by-room control and extra security."], "d": ["À noite, o alarme ativa-se sozinho às 23h00 e as câmaras avisam o telemóvel se alguém se aproximar da porta. De manhã, o quarto aquece antes de acordar, enquanto a sala continua desligada.", "At night, the alarm switches on by itself at 11 pm and the cameras alert your phone if someone approaches the door. In the morning the bedroom warms up before you wake, while the living room stays off."], "l": [["Cada divisão com a sua temperatura e horário", "Each room with its own temperature and schedule"], ["Câmaras e sensores de portas e janelas, com alertas no telemóvel", "Cameras and door and window sensors, with alerts on your phone"], ["Alarme que se ativa por horário ou quando todos saem", "Alarm that switches on by schedule or when everyone leaves"], ["Cablagem pronta para instalar painéis solares", "Wiring ready for solar panels to be installed"]]}, "pre": {"t": ["iBuild Premium", "iBuild Premium"], "i": ["A casa que produz a sua própria energia e responde à sua voz.", "The home that produces its own energy and responds to your voice."], "d": ["Durante o dia, os painéis solares carregam o carro elétrico. À noite, diz “boa noite” e a casa apaga as luzes, tranca as portas e baixa os estores.", "During the day, the solar panels charge the electric car. At night, you say “good night” and the house turns off the lights, locks the doors and lowers the blinds."], "l": [["Painéis solares com acompanhamento da produção em tempo real", "Solar panels with real-time production tracking"], ["Carregador para carro elétrico que aproveita a energia do sol", "EV charger that uses energy from the sun"], ["Música e televisão em todas as divisões", "Music and TV in every room"], ["Comandos de voz com Alexa, Google Home ou Apple Casa", "Voice commands with Alexa, Google Home or Apple Home"]]}}, "palette": {"id": "oceano", "c": {"bg": "#EAF4F8", "surface": "#D6EAF2", "hero": "#CFE6F2", "title": "#0F3B57", "ink": "#1B3442", "muted": "#4C6878", "line": "#B7D3E0", "btn": "#0F5C8A", "accent": "#13789B"}}, "formUrl": "https://formspree.io/f/xjywdwno", "auth2": {"salt": "24a633446d9e121961d68910189f11ed", "iter": 150000, "hash": "942862c266d29bf8e7cb80694490bb0488d7d14b1ce915de3a4e1e1e15e59702"}, "editorOn": true}</script>
+<a id="wa" hidden target="_blank" rel="noopener" aria-label="Falar por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.2 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
+<dialog id="promo" aria-labelledby="pm-t"><h3 id="pm-t">Oferta especial</h3><p id="pm-m"></p><div id="pm-c" class="pmc" hidden><code id="pm-code"></code><button type="button" class="btn alt" id="pm-copy">Copiar código</button></div><div class="dact"><button type="button" class="btn" id="pm-use">Usar no orçamento</button><button type="button" class="btn alt" id="pm-x">Fechar</button></div></dialog>
+<div id="tour" role="dialog" aria-label="Demonstração guiada" hidden><div class="tr-h"><b id="tr-n"></b><button type="button" id="tr-x" aria-label="Fechar">✕</button></div><h3 id="tr-t"></h3><p id="tr-p"></p><div class="tr-f"><button type="button" id="tr-prev"></button><button type="button" id="tr-play"></button><button type="button" id="tr-next" class="p"></button></div></div>
 <div id="adm-ui">
 <button id="adm-open" type="button" tabindex="-1" aria-label="Administração"></button>
-<dialog id="adm-login" aria-labelledby="adm-lt"><h3 id="adm-lt">Administração</h3><p>Introduza a palavra-passe de administrador.</p>
-<input id="adm-pin" type="password" autocomplete="off" style="margin-top:1rem"><p id="adm-err" hidden="" style="color:#B3402F;margin-top:.5rem"></p>
+<dialog id="adm-login" aria-labelledby="adm-lt"><h3 id="adm-lt">Administração</h3><p>Introduza a palavra-passe.</p>
+<input id="adm-pin" type="password" autocomplete="off" style="margin-top:1rem"><p id="adm-err" hidden style="color:#B3402F;margin-top:.5rem"></p>
 <div class="dact"><button class="btn" type="button" id="adm-go">Entrar</button><button class="btn alt" type="button" id="adm-cancel">Cancelar</button></div></dialog>
-<button id="adm-fab" type="button" hidden="">✎ Painel<i id="adm-dot" hidden=""></i></button>
-<aside id="adm-drawer" aria-label="Painel de edição" hidden="">
- <div class="ad-h"><b>Painel de edição</b><span id="ad-dirty" class="ad-badge" hidden="">Por publicar</span><button class="ad-x" id="ad-close" type="button" aria-label="Fechar painel">✕</button></div>
+<button id="adm-fab" type="button" hidden>✎ Painel<i id="adm-dot" hidden></i></button>
+<aside id="adm-drawer" hidden aria-label="Painel de edição">
+ <div class="ad-h"><b>Painel de edição</b><span id="ad-dirty" class="ad-badge" hidden>Por publicar</span><span id="ad-role" class="ad-badge" hidden style="background:#E0F2FE;color:#075985">Editor</span><span id="ad-pend" class="ad-badge" hidden role="button" tabindex="0" style="background:#FEE2E2;color:#991B1B;cursor:pointer">Por aprovar</span><button class="ad-x" id="ad-undo" type="button" aria-label="Desfazer" title="Desfazer" disabled hidden>↶</button><button class="ad-x" id="ad-redo" type="button" aria-label="Refazer" title="Refazer" disabled hidden>↷</button><button class="ad-x" id="ad-close" type="button" aria-label="Fechar painel">✕</button></div>
  <div class="ad-tabs" role="tablist"><button type="button" role="tab" data-t="cont" aria-selected="true">Conteúdo</button><button type="button" role="tab" data-t="apar" aria-selected="false">Aparência</button><button type="button" role="tab" data-t="casas" aria-selected="false">Casas</button><button type="button" role="tab" data-t="orc" aria-selected="false">Orçamento</button><button type="button" role="tab" data-t="promo" aria-selected="false">Promoções</button><button type="button" role="tab" data-t="pub" aria-selected="false">Publicar</button><button type="button" role="tab" data-t="conta" aria-selected="false">Conta</button></div>
  <div class="ad-body">
   <section class="ad-p" data-p="cont">
    <h4>Idioma de edição</h4><div class="seg"><button type="button" class="ab on" id="ad-lpt">Português</button><button type="button" class="ab" id="ad-len">English</button></div>
    <p class="hint">Clique em qualquer texto do site para o editar. Em English, escreva a tradução de cada texto (só funciona em textos de uma só peça).</p>
+   <h4>Demonstração guiada</h4><label class="ck"><input type="checkbox" id="tr-on"> Mostrar o botão «Ver demonstração guiada» na página inicial</label>
    <h4>Faixa de aviso no topo</h4><label class="ck"><input type="checkbox" id="bn-on"> Mostrar faixa</label><label>Texto (PT)<input id="bn-pt"></label><label>Texto (EN)<input id="bn-en"></label><div class="g2"><label>Mostrar a partir de<input type="date" id="bn-from"></label><label>Esconder depois de<input type="date" id="bn-to"></label></div>
    <h4>Contactos</h4><label>Email<input id="as-email"></label><label>Telefone<input id="as-phone"></label><label>Morada<input id="as-addr"></label><button type="button" class="ab p sm" id="ct-apply" style="margin-top:.6rem">Aplicar contactos</button>
    <h4>WhatsApp</h4><label class="ck"><input type="checkbox" id="wa-on"> Mostrar botão de WhatsApp</label><label>Número, com indicativo e só números<input id="wa-num" inputmode="numeric" placeholder="351912345678"></label><label>Mensagem inicial (PT)<input id="wa-pt"></label><label>Mensagem inicial (EN)<input id="wa-en"></label>
    <h4>Agendar secções</h4><p class="hint">A secção só aparece entre as datas escolhidas, sem ser preciso publicar nesse dia. Usa a data do aparelho de quem visita.</p><div class="g2"><label>Secção<select id="sc-sec"></select></label><span></span><label>A partir de<input type="date" id="sc-from"></label><label>Até (inclusive)<input type="date" id="sc-to"></label></div><button type="button" class="ab p sm" id="sc-add" style="margin-top:.6rem">Agendar</button><div id="sc-list"></div>
    <h4>Secções do site</h4><div id="ad-secs"></div>
    <div class="row"><button type="button" class="ab p sm" id="ns-open">+ Nova secção</button></div>
-   <div id="ns-form" hidden=""><p class="lb">Nova secção</p>
+   <div id="ns-form" hidden><p class="lb">Nova secção</p>
     <label>Título<input id="ns-title"></label>
     <label>Disposição<select id="ns-lay"><option value="imgr">Texto e imagem à direita</option><option value="imgl">Texto e imagem à esquerda</option><option value="text">Só texto</option><option value="cards">Cartões (uma linha por cartão: Título | descrição)</option></select></label>
     <label>Texto (um parágrafo por linha)<textarea id="ns-text"></textarea></label>
@@ -719,13 +731,13 @@ body.adm{padding-bottom:84px}
    <div class="row"><button type="button" class="ab p sm" id="og-dl">Descarregar imagem de partilha (og.png)</button></div>
    <p class="hint">Envie o og.png para o GitHub, ao lado do index.html, para o link aparecer com imagem no WhatsApp e nas redes sociais. O título e o endereço aplicam-se quando publicar.</p>
   </section>
-  <section class="ad-p" data-p="apar" hidden="">
+  <section class="ad-p" data-p="apar" hidden>
    <h4>Paletas e cores</h4><div id="adm-cb"></div>
    <div class="row"><button type="button" class="ab sm" id="ad-creset">Voltar ao original</button><button type="button" class="ab sm" id="ad-prev">Ver no telemóvel</button></div>
   </section>
-  <section class="ad-p" data-p="casas" hidden="">
+  <section class="ad-p" data-p="casas" hidden>
    <h4>As suas casas</h4><div id="ad-houses"></div><button type="button" class="ab p sm" id="hs-add" style="margin-top:.6rem">+ Adicionar casa</button>
-   <div id="hs-form" hidden="">
+   <div id="hs-form" hidden>
     <h4 id="hf-title">Editar casa</h4>
     <label>Nome<input id="hf-name"></label>
     <div class="g2"><label>Quartos<input id="hf-rooms"></label><label>Pisos<input id="hf-floors"></label><label>Área<input id="hf-area" placeholder="120 m²"></label><label>Preço desde (€)<input id="hf-price" type="number" min="0" step="1000"></label></div>
@@ -739,15 +751,15 @@ body.adm{padding-bottom:84px}
    <label>Casa<select id="as-m"><option value="ess">iBuild Essencial</option><option value="con">iBuild Conforto</option><option value="pre">iBuild Premium</option></select></label><div id="as-mf"></div>
    <button type="button" class="ab p sm" id="mf-save" style="margin-top:.6rem">Guardar janela</button>
   </section>
-  <section class="ad-p" data-p="orc" hidden="">
+  <section class="ad-p" data-p="orc" hidden>
    <h4>Serviços do simulador</h4><div id="sm-rows"></div><button type="button" class="ab sm" id="sm-add" style="margin-top:.6rem">+ Adicionar serviço</button>
    <h4>Taxas e regras</h4><div class="g2" id="sm-rates"></div>
    <button type="button" class="ab p" id="sm-save" style="margin-top:.8rem">Guardar simulador</button>
   </section>
-  <section class="ad-p" data-p="promo" hidden="">
+  <section class="ad-p" data-p="promo" hidden>
    <h4>Códigos de desconto</h4><p class="hint">Os visitantes escrevem o código no simulador de orçamento. Os códigos ficam visíveis no código da página, por isso use-os em campanhas públicas.</p>
    <div id="pr-list"></div><button type="button" class="ab p sm" id="pr-add" style="margin-top:.6rem">+ Novo código</button>
-   <div id="pr-form" hidden=""><p class="lb" id="pr-ft">Editar código</p>
+   <div id="pr-form" hidden><p class="lb" id="pr-ft">Novo código</p>
     <label>Código<input id="pr-code" placeholder="NATAL10"></label>
     <div class="g2"><label>Tipo<select id="pr-type"><option value="pct">Percentagem (%)</option><option value="eur">Valor fixo (€)</option></select></label><label>Valor<input id="pr-val" type="number" min="0" step="1"></label>
     <label>Válido a partir de<input type="date" id="pr-from"></label><label>Válido até<input type="date" id="pr-to"></label></div>
@@ -756,13 +768,13 @@ body.adm{padding-bottom:84px}
     <p class="hint">Pode usar {DESCONTO}, {CODIGO} e {DATA} nas mensagens.</p>
     <div class="row"><button type="button" class="ab p sm" id="pr-save">Guardar</button><button type="button" class="ab sm" id="pr-cancel">Cancelar</button></div></div>
    <h4>Mensagens prontas</h4><p class="hint">Escolha um modelo e um código. A mensagem é preenchida sozinha, em português e em inglês.</p>
-   <label>Modelo<select id="pr-tpl"><option value="0">Campanha de Natal</option><option value="1">Black Friday</option><option value="2">Primavera</option><option value="3">Verão</option><option value="4">Novos clientes</option><option value="5">Visita grátis</option><option value="6">Últimos dias</option><option value="7">Desconto de lançamento</option></select></label><label>Código<select id="pr-csel"><option value="p1">NATAL10</option><option value="pmx61navo">ADMIN</option></select></label>
+   <label>Modelo<select id="pr-tpl"></select></label><label>Código<select id="pr-csel"></select></label>
    <div class="row"><button type="button" class="ab p sm" id="pr-tobanner">Usar na faixa do topo</button><button type="button" class="ab p sm" id="pr-topop">Usar no pop-up</button></div>
    <h4>Pop-up promocional</h4><label class="ck"><input type="checkbox" id="pp-on"> Mostrar pop-up (uma vez por visita)</label>
-   <label>Código do pop-up<select id="pp-code"><option value="">(sem código)</option><option value="p1">NATAL10</option><option value="pmx61navo">ADMIN</option></select></label><label>Mensagem (PT)<textarea id="pp-pt" style="min-height:70px"></textarea></label><label>Mensagem (EN)<textarea id="pp-en" style="min-height:70px"></textarea></label>
+   <label>Código do pop-up<select id="pp-code"></select></label><label>Mensagem (PT)<textarea id="pp-pt" style="min-height:70px"></textarea></label><label>Mensagem (EN)<textarea id="pp-en" style="min-height:70px"></textarea></label>
    <div class="row"><button type="button" class="ab sm" id="pp-prev">Ver pop-up</button></div>
   </section>
-  <section class="ad-p" data-p="pub" hidden="">
+  <section class="ad-p" data-p="pub" hidden>
    <h4>Estado</h4><p id="pb-state"></p><div class="row"><button type="button" class="ab p" id="pb-pub">Publicar no site</button><button type="button" class="ab" id="pb-dl">Descarregar cópia</button></div>
    <h4>Ligação ao GitHub</h4><p class="hint">O token fica guardado só neste browser e nunca vai para o site.</p>
    <div class="g2"><label>Utilizador<input id="as-gu"></label><label>Repositório<input id="as-gr"></label><label>Branch<input id="as-gb"></label><label>Ficheiro<input id="as-gp"></label></div>
@@ -770,26 +782,32 @@ body.adm{padding-bottom:84px}
    <div class="row"><button type="button" class="ab p sm" id="gh-save">Guardar ligação</button><button type="button" class="ab sm" id="gh-forget">Esquecer token</button><a class="ab sm" href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Criar token</a></div>
    <h4>Formulários</h4><label>Endereço do Formspree<input id="adm-form" placeholder="https://formspree.io/f/..."></label>
    <div class="row"><a class="ab sm" href="https://formspree.io/forms" target="_blank" rel="noopener">Ver pedidos recebidos</a></div>
+   <h4>Verificar antes de publicar</h4><p class="hint">Procura problemas: fotos sem descrição, contraste baixo, ligações partidas, textos de exemplo e traduções em falta. Corre também sozinha antes de cada publicação.</p><div class="row"><button type="button" class="ab p sm" id="au-run">Verificar agora</button></div>
+   <h4>App e Google</h4><label class="ck"><input type="checkbox" id="ap-on"> Permitir instalar o site como app no telemóvel</label><label class="ck"><input type="checkbox" id="ap-seo" checked> Ficheiros para o Google (sitemap e robots.txt)</label><p class="hint">Precisa do endereço do site (em Conteúdo, «Google e partilha») e da ligação ao GitHub. Publique estes ficheiros e depois publique o site para tudo ficar ligado.</p><div class="row"><button type="button" class="ab p sm" id="ap-pub">Publicar ficheiros extra</button></div>
    <h4>Estatísticas de visitas</h4><p class="hint">Conta as visitas sem cookies e sem guardar dados pessoais (GoatCounter, gratuito para uso não comercial). Crie a conta e escreva aqui o seu código.</p><label>Código do GoatCounter<input id="gc-code" placeholder="o-seu-codigo"></label><div class="row"><a class="ab sm" id="gc-open" href="https://www.goatcounter.com/signup" target="_blank" rel="noopener">Abrir estatísticas</a></div><h4>Pedidos recebidos</h4><p class="hint">Mostra os pedidos aqui dentro. Só funciona nos planos pagos do Formspree (Professional), que dão uma chave da API. A chave fica só neste browser.</p><label>Chave da API do Formspree<input type="password" id="fs-key" autocomplete="off"></label><div class="row"><button type="button" class="ab p sm" id="fs-load">Carregar pedidos</button><button type="button" class="ab sm" id="fs-forget">Esquecer chave</button></div><div id="adm-reqs"></div><h4>Versões publicadas</h4><button type="button" class="ab sm" id="hs-load">Carregar versões</button><ul id="adm-hl"></ul>
    <h4>Rascunho</h4><button type="button" class="ab d sm" id="pb-reset">Descartar alterações locais</button>
   </section>
-  <section class="ad-p" data-p="conta" hidden="">
+  <section class="ad-p" data-p="conta" hidden>
    <h4>Palavra-passe</h4><label>Nova palavra-passe<input type="password" id="adm-np" autocomplete="new-password"></label><label>Repetir<input type="password" id="adm-np2" autocomplete="new-password"></label>
-   <p id="adm-se" hidden="" style="color:#B3402F"></p><button type="button" class="ab p sm" id="pw-save" style="margin-top:.6rem">Guardar palavra-passe</button>
+   <p id="adm-se" hidden style="color:#B3402F"></p><button type="button" class="ab p sm" id="pw-save" style="margin-top:.6rem">Guardar palavra-passe</button>
    <p class="hint">A nova palavra-passe só passa a valer no site depois de o publicar.</p>
+   <h4>Perfil de editor</h4><label class="ck"><input type="checkbox" id="ed-on" checked> Permitir entrar como editor</label><p class="hint">O editor entra com a sua própria palavra-passe (a inicial é «rei»), pode alterar o site, mas só o administrador aprova e publica.</p><label>Nova palavra-passe do editor<input type="password" id="ed-np" autocomplete="new-password"></label><p id="ed-se" hidden style="color:#B3402F"></p><button type="button" class="ab p sm" id="ed-save" style="margin-top:.6rem">Guardar perfil de editor</button>
    <h4>Sessão</h4><button type="button" class="ab" id="ad-exit2">Sair do modo de edição</button>
   </section>
  </div>
  <div class="ad-f"><button type="button" class="ab p" id="ad-pub">Publicar no site</button><button type="button" class="ab" id="ad-exit">Sair</button></div>
 </aside>
-<div id="adm-blk" hidden=""><button type="button" data-a="dup">Duplicar</button><button type="button" data-a="del">Apagar</button></div>
-<input type="file" id="adm-file" accept="image/*" hidden="">
-<div id="adm-pv" hidden=""><div class="pvbox"><button type="button" id="pv-x">✕ Fechar</button><iframe id="pv-f" title="Pré-visualização no telemóvel"></iframe></div></div>
-<div id="adm-toast" hidden="">A publicar…</div>
+<div id="adm-blk" hidden><button type="button" data-a="dup">Duplicar</button><button type="button" data-a="del">Apagar</button></div>
+<input type="file" id="adm-file" accept="image/*" hidden>
+<dialog id="adm-appr" aria-labelledby="ar-t"><h3 id="ar-t">Aprovação do administrador</h3><p>Esta ação precisa de ser aprovada. Escreva a palavra-passe de administrador.</p><input id="ar-pin" type="password" autocomplete="off" style="margin-top:.8rem"><p id="ar-err" hidden style="color:#B3402F;margin-top:.5rem"></p><div class="dact"><button type="button" class="ab p" id="ar-ok">Aprovar</button><button type="button" class="ab" id="ar-cancel">Cancelar</button></div></dialog>
+<dialog id="adm-pend" aria-labelledby="pd-t"><h3 id="pd-t">Alterações por aprovar</h3><p id="pd-m"></p><div class="dact"><button type="button" class="ab p" id="pd-ok">Aceitar</button><button type="button" class="ab d" id="pd-no">Rejeitar</button><button type="button" class="ab" id="pd-later">Decidir depois</button></div></dialog>
+<dialog id="adm-audit" aria-labelledby="au-t"><h3 id="au-t">Verificação do site</h3><ul id="au-list"></ul><div class="dact"><button type="button" class="ab p" id="au-pub" hidden>Publicar mesmo assim</button><button type="button" class="ab" id="au-fix" hidden>Escurecer cor de destaque</button><button type="button" class="ab" id="au-close">Fechar</button></div></dialog>
+<div id="adm-pv" hidden><div class="pvbox"><button type="button" id="pv-x">✕ Fechar</button><iframe id="pv-f" title="Pré-visualização no telemóvel"></iframe></div></div>
+<div id="adm-toast" hidden></div>
 </div>
 <script>
 (function(){
-  var SITE_V=8,admin=false,DATA={calc:{},base:290};
+  var SITE_V=10,admin=false,DATA={calc:{},base:290};
   try{DATA=JSON.parse(document.getElementById('site-data').textContent);}catch(e){}
   try{var dr=JSON.parse(localStorage.getItem('ib-draft')||'null');if(dr&&dr.v===SITE_V){document.querySelector('main').innerHTML=dr.main;DATA=dr.data;}}catch(e){}
   var PK=['bg','surface','hero','title','ink','muted','line','btn','accent'],PVAR=['--bg','--surface','--hero','--title','--ink','--muted','--line','--btn','--teal'];
@@ -823,11 +841,13 @@ body.adm{padding-bottom:84px}
   }
   applyPalette(DATA.palette);
   DATA.wa=DATA.wa||{on:false,num:'',pt:'Olá! Gostava de saber mais sobre as casas e a domótica da iBuild.',en:'Hi! I would like to know more about iBuild homes and home automation.'};
+  DATA.tour=DATA.tour||{on:true};DATA.app=DATA.app||{on:false,seo:true};
   DATA.promos=DATA.promos||[{id:'p1',code:'BEMVINDO10',type:'pct',value:10,from:'',to:'',on:false,pt:'Código aplicado: {DESCONTO} de desconto no orçamento.',en:'Code applied: {DESCONTO} off your quote.'}];
   DATA.pop=DATA.pop||{on:false,code:'',pt:'',en:''};
   DATA.stats=DATA.stats||{code:''};DATA.sched=DATA.sched||{};
   DATA.site=DATA.site||{url:'',title:'',titleEn:'',desc:''};
   DATA.contact=DATA.contact||{email:'geral@ibuild.pt',phone:'+351 253 000 000',addr:'Póvoa de Lanhoso, Braga'};
+  try{var b0=JSON.parse(document.getElementById('site-data').textContent);if(!DATA.auth2&&b0.auth2){DATA.auth2=b0.auth2;DATA.editorOn=b0.editorOn;}}catch(e){}
   var EN={
 "Serviços":"Services","Casas":"Homes","Projeto":"Project","Como trabalhamos":"How we work","Pedir orçamento":"Get a quote",
 "Uma casa que se ajusta a quem vive nela.":"A home that adapts to the people living in it.",
@@ -860,7 +880,7 @@ body.adm{padding-bottom:84px}
 "Peça um orçamento sem compromisso":"Request a quote with no obligation","Diga-nos o que procura e respondemos em 2 dias úteis.":"Tell us what you are looking for and we will reply within 2 working days.",
 "Telefone":"Phone","Morada":"Address","Nome":"Name","Pretende":"I am interested in","Mensagem":"Message",
 "Comprar uma casa automatizada":"Buying an automated home","Outro assunto":"Something else","Enviar pedido":"Send request",
-"© 2026 iBuild. Projeto escolar de Prova de Aptidão Profissional.":"© 2026 iBuild. School project for the Professional Aptitude Test (PAP).","Casas e domótica":"Homes and home automation","Orçamento":"Quote","Simule o seu orçamento":"Estimate your quote","Escolha o que quer automatizar e veja logo um valor estimado, com equipamento e instalação incluídos.":"Choose what you want to automate and see an estimated price straight away, with equipment and installation included.","Ponto de partida":"Starting point","Escolher um modelo":"Choose a model","O seu orçamento":"Your quote","Pedir este orçamento":"Request this quote","Valores estimados para Portugal continental, com IVA e instalação incluídos. O preço final é confirmado depois de visitarmos a casa.":"Estimated prices for mainland Portugal, including VAT and installation. The final price is confirmed after we visit the home.","Aceito que a iBuild use os meus dados apenas para responder a este pedido.":"I agree that iBuild may use my data only to reply to this request.","Sobre a iBuild": "About iBuild", "A iBuild nasceu da ideia de que uma casa inteligente não deve ser complicada nem cara de manter. Construímos casas já automatizadas e levamos a domótica a casas que já existem, em Braga e arredores.": "iBuild was born from the idea that a smart home should not be complicated or expensive to maintain. We build homes that come already automated and bring home automation to existing homes, in Braga and the surrounding area.", "Escolhemos equipamentos fiáveis e sistemas abertos, para que a sua casa possa continuar a crescer no futuro.": "We choose reliable equipment and open systems, so your home can keep growing in the future.", "Simplicidade": "Simplicity", "Uma só app, instruções claras e nada de manuais de 100 páginas.": "One app, clear instructions and no 100-page manuals.", "Transparência": "Transparency", "Preços claros e orçamento antes de começar, sem custos escondidos.": "Clear prices and a quote before we start, with no hidden costs.", "Apoio": "Support", "Ficamos disponíveis depois da instalação, para dúvidas e ajustes.": "We stay available after installation for questions and adjustments.", "Perguntas frequentes": "Frequently asked questions", "Preciso de fazer obras para automatizar a minha casa?": "Do I need building work to automate my home?", "Na maioria dos casos não. Muitos equipamentos funcionam sem fios ou aproveitam a cablagem que já existe. Em casas novas, a pré-instalação é feita durante a construção.": "In most cases, no. Many devices are wireless or use the wiring that already exists. In new homes, the pre-wiring is done during construction.", "A casa continua a funcionar se falhar a internet?": "Does the house keep working if the internet goes down?", "Sim. Interruptores, termóstatos e fechaduras continuam a funcionar manualmente. Só o controlo à distância pelo telemóvel precisa de internet.": "Yes. Switches, thermostats and locks still work manually. Only remote control from your phone needs internet.", "Quanto tempo demora a instalação?": "How long does installation take?", "Um projeto pequeno, como luzes e termóstatos, fica pronto em um ou dois dias. Uma casa completa pode demorar algumas semanas.": "A small project, such as lights and thermostats, is ready in one or two days. A complete home can take a few weeks.", "É seguro? Os meus dados ficam protegidos?": "Is it safe? Is my data protected?", "Usamos equipamentos com palavras-passe fortes e atualizações de segurança, e mostramos como proteger a rede. Só a pessoa responsável tem acesso às câmaras e à fechadura.": "We use devices with strong passwords and security updates, and we show you how to protect your network. Only the person in charge has access to the cameras and the lock.", "Posso começar com pouco e acrescentar depois?": "Can I start small and add more later?", "Sim. Pode começar pelas luzes e acrescentar estores, segurança ou painéis solares mais tarde, porque o sistema foi pensado para crescer.": "Yes. You can start with the lights and add blinds, security or solar panels later, because the system is designed to grow.", "Que apoio têm depois da instalação?": "What support do you offer after installation?", "Damos formação sobre a app e ficamos disponíveis por telefone e email para dúvidas e ajustes.": "We train you on the app and stay available by phone and email for questions and adjustments.", "Sobre nós": "About us", "Política de privacidade": "Privacy policy", "Quem somos": "Who we are", "A iBuild é responsável pelo tratamento dos dados recolhidos neste site. Contacto: geral@ibuild.pt.": "iBuild is responsible for processing the data collected on this site. Contact: geral@ibuild.pt.", "Que dados recolhemos": "What data we collect", "Nome, email, o serviço em que está interessado e a mensagem que escrever, incluindo o orçamento do simulador, quando o envia.": "Name, email, the service you are interested in and the message you write, including the estimator quote when you send it.", "Para que usamos os dados": "What we use the data for", "Apenas para responder ao seu pedido de contacto ou de orçamento. Não vendemos os dados nem os partilhamos com terceiros para publicidade.": "Only to reply to your contact or quote request. We do not sell the data or share it with third parties for advertising.", "Durante quanto tempo guardamos": "How long we keep it", "O tempo necessário para tratar o seu pedido e, no máximo, 12 meses.": "As long as needed to handle your request and no more than 12 months.", "Onde ficam guardados": "Where it is stored", "O formulário é processado pela plataforma de alojamento (Netlify), que guarda os pedidos por nossa conta.": "The form is processed by the hosting platform (Netlify), which stores requests on our behalf.", "Os seus direitos": "Your rights", "Pode pedir o acesso, a correção ou o apagamento dos seus dados a qualquer momento, escrevendo para geral@ibuild.pt. Pode também apresentar queixa à Comissão Nacional de Proteção de Dados (CNPD).": "You can ask to access, correct or delete your data at any time by writing to geral@ibuild.pt. You can also lodge a complaint with the Portuguese data protection authority (CNPD).","A iBuild não é uma empresa real. É um projeto criado por Rodrigo e Tiago no contexto da nossa Prova de Aptidão Profissional (PAP), para mostrar como seria uma empresa que vende casas automatizadas e serviços de domótica.":"iBuild is not a real company. It is a project created by Rodrigo and Tiago as part of our Professional Aptitude Test (PAP), to show what a company selling automated homes and home automation services would look like.","Os preços, os modelos de casas e os serviços que vê neste site foram pensados para esta demonstração e não são ofertas reais.":"The prices, house models and services you see on this site were designed for this demonstration and are not real offers.","A iBuild não é uma empresa real: este site é um projeto escolar de Rodrigo e Tiago, feito no contexto da Prova de Aptidão Profissional (PAP). Os dados recolhidos servem apenas para demonstração e são tratados pelos autores do projeto. Contacto: geral@ibuild.pt.":"iBuild is not a real company: this site is a school project by Rodrigo and Tiago, made as part of the Professional Aptitude Test (PAP). The data collected is for demonstration only and is handled by the project authors. Contact: geral@ibuild.pt.","Casa de dois pisos com garagem, painéis solares e jardim": "Two-storey house with garage, solar panels and garden", "Cenários": "Scenes", "Cozinha": "Kitchen", "Escritório": "Office", "Garagem": "Garage", "Painéis solares": "Solar panels", "Carro elétrico": "EV charging", "Rega": "Watering", "TV e música": "TV and music", "Noite": "Night", "Consumo": "Consumption", "Produção solar": "Solar production", "Rede": "Grid", "Bom dia": "Good morning", "Sair de casa": "Leaving home", "Cinema": "Movie night", "Boa noite": "Good night", "Cheguei a casa": "Arriving home", "O projeto por trás do site": "The project behind the site", "Este site foi criado por Rodrigo e Tiago para a Prova de Aptidão Profissional (PAP). Aqui ficam os objetivos, as tecnologias e as funcionalidades principais.": "This site was created by Rodrigo and Tiago for the Professional Aptitude Test (PAP). Here are the main goals, technologies and features.", "Objetivos": "Goals", "Criar o site de uma empresa fictícia de casas automatizadas e domótica.": "Create the website of a fictional company selling automated homes and home automation.", "Mostrar como a domótica funciona numa demonstração interativa.": "Show how home automation works in an interactive demo.", "Aplicar na prática o que aprendemos.": "Put what we have learned into practice.", "Tecnologias": "Technologies", "HTML para a estrutura da página.": "HTML for the page structure.", "CSS para o aspeto e para o ecrã do telemóvel.": "CSS for the look and for phone screens.", "JavaScript para a casa interativa, o simulador e o idioma.": "JavaScript for the interactive house, the estimator and the language.", "Netlify para pôr o site na internet e receber os pedidos.": "Netlify to put the site online and receive requests.", "Funcionalidades": "Features", "Casa interativa com cenários e consumo de energia.": "Interactive house with scenes and energy use.", "Simulador de orçamento com preços realistas.": "Quote estimator with realistic prices.", "Site em português e inglês.": "Site in Portuguese and English.", "Formulário de contacto e política de privacidade.": "Contact form and privacy policy.", "O projeto": "The project","Dia:": "Day:", "Noite:": "Night:", "Estores abertos e luzes apagadas.": "Blinds open and lights off.", "Estores fechados, luzes acesas e porta trancada.": "Blinds closed, lights on and door locked.", "Estores abertos e alarme desligado.": "Blinds open and alarm off.", "Estores fechados, alarme ativo, câmara a vigiar e quartos aquecidos.": "Blinds closed, alarm on, camera watching and bedrooms heated.", "Os painéis solares produzem a energia que a casa usa.": "The solar panels produce the energy the house uses.", "Luzes e estores automáticos, alarme ativo e carro a carregar.": "Automatic lights and blinds, alarm on and the car charging.", "Casa T2 com dois quartos, luzes e estores automáticos": "2-bedroom house with automatic lights and blinds", "Casa T3 com três quartos, câmara e pré-instalação solar": "3-bedroom house with camera and solar pre-wiring", "Casa T4 com dois pisos, painéis solares e carro elétrico": "4-bedroom two-storey house with solar panels and electric car","Responda em três passos e veja um valor estimado, com equipamento e instalação incluídos.": "Answer in three steps and see an estimated price, with equipment and installation included.", "O seu projeto": "Your project", "Tipo de projeto": "Project type", "Casa nova": "New home", "Casa já existente": "Existing home", "Tipologia": "Bedrooms", "Acabamento dos equipamentos": "Equipment finish", "Essencial": "Essential", "Standard": "Standard", "Premium": "Premium", "Limpar": "Clear", "Opções e pagamento": "Options and payment", "Instalação prioritária": "Priority installation", "Começamos em 7 dias (+15 %).": "We start within 7 days (+15%).", "Formação em casa para toda a família": "In-home training for the whole family", "Sessão prática de 2 horas.": "Hands-on 2-hour session.", "Contrato de manutenção anual": "Annual maintenance contract", "Visita anual e atualizações. Cobrado por ano, fora do total.": "Yearly visit and updates. Charged per year, not included in the total.", "Pagamento": "Payment", "De uma só vez": "Single payment", "12 meses": "12 months", "24 meses": "24 months", "36 meses": "36 months", "60 meses": "60 months", "Valores estimados para Portugal continental, com IVA e instalação incluídos. A poupança e a mensalidade são indicativas (juros ilustrativos de 5 %). O preço final é confirmado depois de visitarmos a casa.": "Estimated prices for mainland Portugal, including VAT and installation. Savings and monthly payment are indicative (illustrative 5% interest). The final price is confirmed after we visit the home.","Compare os modelos": "Compare the models", "Característica": "Feature", "Mais escolhido": "Most popular", "Quartos": "Bedrooms", "Área": "Area", "Pisos": "Floors", "Preço desde": "Price from", "Termóstato único": "Single thermostat", "Por divisão": "Per room", "Câmaras e alarme": "Cameras and alarm", "Pré-instalação solar": "Solar pre-wiring", "Carregador de carro elétrico": "EV charger", "Simular orçamento": "Estimate a quote", "Orçamento": "Quote", "Incluído": "Included", "Não incluído": "Not included", "Marque uma visita": "Book a visit", "Veja a casa ou o espaço a automatizar com um dos nossos técnicos. É gratuita e sem compromisso.": "See the home or space to automate with one of our technicians. It is free and with no obligation.", "Escolha o dia e a hora": "Choose the day and time", "De segunda a sexta, das 9h às 18h.": "Monday to Friday, 9am to 6pm.", "Confirmamos por email": "We confirm by email", "Respondemos em 1 dia útil.": "We reply within 1 working day.", "Visita de cerca de 1 hora": "Visit of about 1 hour", "Medimos, ouvimos as suas ideias e ficamos com tudo para o orçamento final.": "We measure, listen to your ideas and gather everything for the final quote.", "Tipo de visita": "Visit type", "Em casa": "At home", "Por videochamada": "By video call", "Dia": "Day", "Hora": "Time", "Localidade": "Town", "Notas (opcional)": "Notes (optional)", "Pedir visita": "Request visit", "Adicionar ao calendário": "Add to calendar","Começamos em 7 dias, com um acréscimo ao preço.": "We start within 7 days, with a surcharge on the price.", "Valores estimados para Portugal continental, com IVA e instalação incluídos. A poupança e a mensalidade são indicativas (com juros ilustrativos). O preço final é confirmado depois de visitarmos a casa.": "Estimated prices for mainland Portugal, including VAT and installation. Savings and monthly payment are indicative (with illustrative interest). The final price is confirmed after we visit the home.","Falar por WhatsApp": "Chat on WhatsApp", "Estatísticas de visitas": "Visit statistics", "Contamos as visitas ao site com o GoatCounter, que não usa cookies e não guarda dados pessoais.": "We count visits to the site with GoatCounter, which does not use cookies and does not store personal data.", "Os pedidos dos formulários são recebidos através do serviço Formspree, que os guarda por nossa conta.": "Form requests are received through the Formspree service, which stores them on our behalf.","Oferta especial": "Special offer", "Copiar código": "Copy code", "Usar no orçamento": "Use in the quote", "Código de desconto": "Discount code", "Aplicar": "Apply","O que inclui":"What is included","Exemplo de um dia":"Example of a day","Fechar":"Close"
+"© 2026 iBuild. Projeto escolar de Prova de Aptidão Profissional.":"© 2026 iBuild. School project for the Professional Aptitude Test (PAP).","Casas e domótica":"Homes and home automation","Orçamento":"Quote","Simule o seu orçamento":"Estimate your quote","Escolha o que quer automatizar e veja logo um valor estimado, com equipamento e instalação incluídos.":"Choose what you want to automate and see an estimated price straight away, with equipment and installation included.","Ponto de partida":"Starting point","Escolher um modelo":"Choose a model","O seu orçamento":"Your quote","Pedir este orçamento":"Request this quote","Valores estimados para Portugal continental, com IVA e instalação incluídos. O preço final é confirmado depois de visitarmos a casa.":"Estimated prices for mainland Portugal, including VAT and installation. The final price is confirmed after we visit the home.","Aceito que a iBuild use os meus dados apenas para responder a este pedido.":"I agree that iBuild may use my data only to reply to this request.","Sobre a iBuild": "About iBuild", "A iBuild nasceu da ideia de que uma casa inteligente não deve ser complicada nem cara de manter. Construímos casas já automatizadas e levamos a domótica a casas que já existem, em Braga e arredores.": "iBuild was born from the idea that a smart home should not be complicated or expensive to maintain. We build homes that come already automated and bring home automation to existing homes, in Braga and the surrounding area.", "Escolhemos equipamentos fiáveis e sistemas abertos, para que a sua casa possa continuar a crescer no futuro.": "We choose reliable equipment and open systems, so your home can keep growing in the future.", "Simplicidade": "Simplicity", "Uma só app, instruções claras e nada de manuais de 100 páginas.": "One app, clear instructions and no 100-page manuals.", "Transparência": "Transparency", "Preços claros e orçamento antes de começar, sem custos escondidos.": "Clear prices and a quote before we start, with no hidden costs.", "Apoio": "Support", "Ficamos disponíveis depois da instalação, para dúvidas e ajustes.": "We stay available after installation for questions and adjustments.", "Perguntas frequentes": "Frequently asked questions", "Preciso de fazer obras para automatizar a minha casa?": "Do I need building work to automate my home?", "Na maioria dos casos não. Muitos equipamentos funcionam sem fios ou aproveitam a cablagem que já existe. Em casas novas, a pré-instalação é feita durante a construção.": "In most cases, no. Many devices are wireless or use the wiring that already exists. In new homes, the pre-wiring is done during construction.", "A casa continua a funcionar se falhar a internet?": "Does the house keep working if the internet goes down?", "Sim. Interruptores, termóstatos e fechaduras continuam a funcionar manualmente. Só o controlo à distância pelo telemóvel precisa de internet.": "Yes. Switches, thermostats and locks still work manually. Only remote control from your phone needs internet.", "Quanto tempo demora a instalação?": "How long does installation take?", "Um projeto pequeno, como luzes e termóstatos, fica pronto em um ou dois dias. Uma casa completa pode demorar algumas semanas.": "A small project, such as lights and thermostats, is ready in one or two days. A complete home can take a few weeks.", "É seguro? Os meus dados ficam protegidos?": "Is it safe? Is my data protected?", "Usamos equipamentos com palavras-passe fortes e atualizações de segurança, e mostramos como proteger a rede. Só a pessoa responsável tem acesso às câmaras e à fechadura.": "We use devices with strong passwords and security updates, and we show you how to protect your network. Only the person in charge has access to the cameras and the lock.", "Posso começar com pouco e acrescentar depois?": "Can I start small and add more later?", "Sim. Pode começar pelas luzes e acrescentar estores, segurança ou painéis solares mais tarde, porque o sistema foi pensado para crescer.": "Yes. You can start with the lights and add blinds, security or solar panels later, because the system is designed to grow.", "Que apoio têm depois da instalação?": "What support do you offer after installation?", "Damos formação sobre a app e ficamos disponíveis por telefone e email para dúvidas e ajustes.": "We train you on the app and stay available by phone and email for questions and adjustments.", "Sobre nós": "About us", "Política de privacidade": "Privacy policy", "Quem somos": "Who we are", "A iBuild é responsável pelo tratamento dos dados recolhidos neste site. Contacto: geral@ibuild.pt.": "iBuild is responsible for processing the data collected on this site. Contact: geral@ibuild.pt.", "Que dados recolhemos": "What data we collect", "Nome, email, o serviço em que está interessado e a mensagem que escrever, incluindo o orçamento do simulador, quando o envia.": "Name, email, the service you are interested in and the message you write, including the estimator quote when you send it.", "Para que usamos os dados": "What we use the data for", "Apenas para responder ao seu pedido de contacto ou de orçamento. Não vendemos os dados nem os partilhamos com terceiros para publicidade.": "Only to reply to your contact or quote request. We do not sell the data or share it with third parties for advertising.", "Durante quanto tempo guardamos": "How long we keep it", "O tempo necessário para tratar o seu pedido e, no máximo, 12 meses.": "As long as needed to handle your request and no more than 12 months.", "Onde ficam guardados": "Where it is stored", "O formulário é processado pela plataforma de alojamento (Netlify), que guarda os pedidos por nossa conta.": "The form is processed by the hosting platform (Netlify), which stores requests on our behalf.", "Os seus direitos": "Your rights", "Pode pedir o acesso, a correção ou o apagamento dos seus dados a qualquer momento, escrevendo para geral@ibuild.pt. Pode também apresentar queixa à Comissão Nacional de Proteção de Dados (CNPD).": "You can ask to access, correct or delete your data at any time by writing to geral@ibuild.pt. You can also lodge a complaint with the Portuguese data protection authority (CNPD).","A iBuild não é uma empresa real. É um projeto criado por Rodrigo e Tiago no contexto da nossa Prova de Aptidão Profissional (PAP), para mostrar como seria uma empresa que vende casas automatizadas e serviços de domótica.":"iBuild is not a real company. It is a project created by Rodrigo and Tiago as part of our Professional Aptitude Test (PAP), to show what a company selling automated homes and home automation services would look like.","Os preços, os modelos de casas e os serviços que vê neste site foram pensados para esta demonstração e não são ofertas reais.":"The prices, house models and services you see on this site were designed for this demonstration and are not real offers.","A iBuild não é uma empresa real: este site é um projeto escolar de Rodrigo e Tiago, feito no contexto da Prova de Aptidão Profissional (PAP). Os dados recolhidos servem apenas para demonstração e são tratados pelos autores do projeto. Contacto: geral@ibuild.pt.":"iBuild is not a real company: this site is a school project by Rodrigo and Tiago, made as part of the Professional Aptitude Test (PAP). The data collected is for demonstration only and is handled by the project authors. Contact: geral@ibuild.pt.","Casa de dois pisos com garagem, painéis solares e jardim": "Two-storey house with garage, solar panels and garden", "Cenários": "Scenes", "Cozinha": "Kitchen", "Escritório": "Office", "Garagem": "Garage", "Painéis solares": "Solar panels", "Carro elétrico": "EV charging", "Rega": "Watering", "TV e música": "TV and music", "Noite": "Night", "Consumo": "Consumption", "Produção solar": "Solar production", "Rede": "Grid", "Bom dia": "Good morning", "Sair de casa": "Leaving home", "Cinema": "Movie night", "Boa noite": "Good night", "Cheguei a casa": "Arriving home", "O projeto por trás do site": "The project behind the site", "Este site foi criado por Rodrigo e Tiago para a Prova de Aptidão Profissional (PAP). Aqui ficam os objetivos, as tecnologias e as funcionalidades principais.": "This site was created by Rodrigo and Tiago for the Professional Aptitude Test (PAP). Here are the main goals, technologies and features.", "Objetivos": "Goals", "Criar o site de uma empresa fictícia de casas automatizadas e domótica.": "Create the website of a fictional company selling automated homes and home automation.", "Mostrar como a domótica funciona numa demonstração interativa.": "Show how home automation works in an interactive demo.", "Aplicar na prática o que aprendemos.": "Put what we have learned into practice.", "Tecnologias": "Technologies", "HTML para a estrutura da página.": "HTML for the page structure.", "CSS para o aspeto e para o ecrã do telemóvel.": "CSS for the look and for phone screens.", "JavaScript para a casa interativa, o simulador e o idioma.": "JavaScript for the interactive house, the estimator and the language.", "Netlify para pôr o site na internet e receber os pedidos.": "Netlify to put the site online and receive requests.", "Funcionalidades": "Features", "Casa interativa com cenários e consumo de energia.": "Interactive house with scenes and energy use.", "Simulador de orçamento com preços realistas.": "Quote estimator with realistic prices.", "Site em português e inglês.": "Site in Portuguese and English.", "Formulário de contacto e política de privacidade.": "Contact form and privacy policy.", "O projeto": "The project","Dia:": "Day:", "Noite:": "Night:", "Estores abertos e luzes apagadas.": "Blinds open and lights off.", "Estores fechados, luzes acesas e porta trancada.": "Blinds closed, lights on and door locked.", "Estores abertos e alarme desligado.": "Blinds open and alarm off.", "Estores fechados, alarme ativo, câmara a vigiar e quartos aquecidos.": "Blinds closed, alarm on, camera watching and bedrooms heated.", "Os painéis solares produzem a energia que a casa usa.": "The solar panels produce the energy the house uses.", "Luzes e estores automáticos, alarme ativo e carro a carregar.": "Automatic lights and blinds, alarm on and the car charging.", "Casa T2 com dois quartos, luzes e estores automáticos": "2-bedroom house with automatic lights and blinds", "Casa T3 com três quartos, câmara e pré-instalação solar": "3-bedroom house with camera and solar pre-wiring", "Casa T4 com dois pisos, painéis solares e carro elétrico": "4-bedroom two-storey house with solar panels and electric car","Responda em três passos e veja um valor estimado, com equipamento e instalação incluídos.": "Answer in three steps and see an estimated price, with equipment and installation included.", "O seu projeto": "Your project", "Tipo de projeto": "Project type", "Casa nova": "New home", "Casa já existente": "Existing home", "Tipologia": "Bedrooms", "Acabamento dos equipamentos": "Equipment finish", "Essencial": "Essential", "Standard": "Standard", "Premium": "Premium", "Limpar": "Clear", "Opções e pagamento": "Options and payment", "Instalação prioritária": "Priority installation", "Começamos em 7 dias (+15 %).": "We start within 7 days (+15%).", "Formação em casa para toda a família": "In-home training for the whole family", "Sessão prática de 2 horas.": "Hands-on 2-hour session.", "Contrato de manutenção anual": "Annual maintenance contract", "Visita anual e atualizações. Cobrado por ano, fora do total.": "Yearly visit and updates. Charged per year, not included in the total.", "Pagamento": "Payment", "De uma só vez": "Single payment", "12 meses": "12 months", "24 meses": "24 months", "36 meses": "36 months", "60 meses": "60 months", "Valores estimados para Portugal continental, com IVA e instalação incluídos. A poupança e a mensalidade são indicativas (juros ilustrativos de 5 %). O preço final é confirmado depois de visitarmos a casa.": "Estimated prices for mainland Portugal, including VAT and installation. Savings and monthly payment are indicative (illustrative 5% interest). The final price is confirmed after we visit the home.","Compare os modelos": "Compare the models", "Característica": "Feature", "Mais escolhido": "Most popular", "Quartos": "Bedrooms", "Área": "Area", "Pisos": "Floors", "Preço desde": "Price from", "Termóstato único": "Single thermostat", "Por divisão": "Per room", "Câmaras e alarme": "Cameras and alarm", "Pré-instalação solar": "Solar pre-wiring", "Carregador de carro elétrico": "EV charger", "Simular orçamento": "Estimate a quote", "Orçamento": "Quote", "Incluído": "Included", "Não incluído": "Not included", "Marque uma visita": "Book a visit", "Veja a casa ou o espaço a automatizar com um dos nossos técnicos. É gratuita e sem compromisso.": "See the home or space to automate with one of our technicians. It is free and with no obligation.", "Escolha o dia e a hora": "Choose the day and time", "De segunda a sexta, das 9h às 18h.": "Monday to Friday, 9am to 6pm.", "Confirmamos por email": "We confirm by email", "Respondemos em 1 dia útil.": "We reply within 1 working day.", "Visita de cerca de 1 hora": "Visit of about 1 hour", "Medimos, ouvimos as suas ideias e ficamos com tudo para o orçamento final.": "We measure, listen to your ideas and gather everything for the final quote.", "Tipo de visita": "Visit type", "Em casa": "At home", "Por videochamada": "By video call", "Dia": "Day", "Hora": "Time", "Localidade": "Town", "Notas (opcional)": "Notes (optional)", "Pedir visita": "Request visit", "Adicionar ao calendário": "Add to calendar","Começamos em 7 dias, com um acréscimo ao preço.": "We start within 7 days, with a surcharge on the price.", "Valores estimados para Portugal continental, com IVA e instalação incluídos. A poupança e a mensalidade são indicativas (com juros ilustrativos). O preço final é confirmado depois de visitarmos a casa.": "Estimated prices for mainland Portugal, including VAT and installation. Savings and monthly payment are indicative (with illustrative interest). The final price is confirmed after we visit the home.","Falar por WhatsApp": "Chat on WhatsApp", "Estatísticas de visitas": "Visit statistics", "Contamos as visitas ao site com o GoatCounter, que não usa cookies e não guarda dados pessoais.": "We count visits to the site with GoatCounter, which does not use cookies and does not store personal data.", "Os pedidos dos formulários são recebidos através do serviço Formspree, que os guarda por nossa conta.": "Form requests are received through the Formspree service, which stores them on our behalf.","Oferta especial": "Special offer", "Copiar código": "Copy code", "Usar no orçamento": "Use in the quote", "Código de desconto": "Discount code", "Aplicar": "Apply","▶ Ver demonstração guiada": "▶ Watch the guided demo","O que inclui":"What is included","Exemplo de um dia":"Example of a day","Fechar":"Close"
   };
   var CAPS=[
 ["Cozinha e sala em espaço aberto, com a televisão e o sofá virados para o terraço.","Open-plan kitchen and living room, with the TV and sofa facing the terrace."],
@@ -893,7 +913,7 @@ noite:[["Modo noite: sem sol, os painéis deixam de produzir.","Night mode: no s
   var okEl=document.getElementById('ok'), m=document.getElementById('main'), c=document.getElementById('cap');
   var L=lang==='en'?1:0;
 
-  var nodes=[],attrs=[],NOTX='#status,#cap,#ok,#dt,#di,#dd,#dl,#qrows,#qres,#mc,#mp,#mn,.price,.cmp-price,#vok,#topbar,a[data-auto],#q-cmsg,#pm-m,#pm-code,#adm-ui';
+  var nodes=[],attrs=[],NOTX='#status,#cap,#ok,#dt,#di,#dd,#dl,#qrows,#qres,#mc,#mp,#mn,.price,.cmp-price,#vok,#topbar,a[data-auto],#q-cmsg,#pm-m,#pm-code,#tour,#adm-ui';
   function capture(){
     nodes=[];attrs=[];
     var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n;
@@ -922,7 +942,7 @@ noite:[["Modo noite: sem sol, os painéis deixam de produzir.","Night mode: no s
     attrs.forEach(function(o){o.el.setAttribute(o.a,(L&&EN[o.pt])?EN[o.pt]:o.pt);});
     document.documentElement.lang=L?'en':'pt-PT';document.title=TITLE[L];
     document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l);});
-    renderStatus();renderOk();renderDlg();renderQ();renderHouse();renderPrices();renderV();renderBanner();renderWA();syncNav();renderStats();show(cur);
+    renderStatus();renderOk();renderDlg();renderQ();renderHouse();renderPrices();renderV();renderBanner();renderWA();syncNav();renderStats();renderTour();tourCard();show(cur);
     try{localStorage.setItem('ib-lang',l);}catch(e){}
   }
   document.querySelectorAll('.lang button').forEach(function(b){b.addEventListener('click',function(){if(admin)return;apply(b.dataset.l);});});
@@ -1099,7 +1119,7 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
   // ===== administração =====
   var $=function(id){return document.getElementById(id);};
   var EDIT_SEL='h1,h2,h3,h4,p,li,summary,td,th,footer .wrap>span:first-child',NOEDIT=NOTX+',.lang,[hidden]',BLK='li,details,.svc>div,.steps>li,.vals>div,.pap>div,.ns-card';
-  var tb=$('adm-blk'),cur2=null,saveT=null,toastT=null,editLang='pt',enEls=[],lastMain=null,dirty=false,fileTarget=null,curTab='cont',hfIdx=-1,mk=null;
+  var tb=$('adm-blk'),cur2=null,saveT=null,toastT=null,editLang='pt',enEls=[],lastMain=null,dirty=false,fileTarget=null,curTab='cont',hfIdx=-1,mk=null,role='admin',apprUntil=0,apprCb=null;
   var SECN={servicos:'Serviços',casas:'Casas e comparador',orcamento:'Simulador de orçamento',projeto:'Projeto em destaque (fotos)',processo:'Como trabalhamos',sobre:'Quem somos',faq:'Perguntas frequentes',pap:'O projeto por trás do site',visita:'Marcar visita',contacto:'Contacto'};
   function toast(t){var e=$('adm-toast');e.textContent=t;e.hidden=false;clearTimeout(toastT);toastT=setTimeout(function(){e.hidden=true;},4200);}
   function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
@@ -1122,19 +1142,22 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
   // ----- estado e rascunho -----
   function lastPub(){try{return +localStorage.getItem('ib-lastpub')||0;}catch(e){return 0;}}
   function pbState(){var s=$('pb-state');if(!s)return;var lp=lastPub();
-    s.textContent=(dirty?'Tem alterações que ainda não estão no site. Clique em «Publicar no site».':'Não há alterações por publicar.')+(lp?' Última publicação: '+new Date(lp).toLocaleString('pt-PT',{dateStyle:'short',timeStyle:'short'})+'.':'');}
+    s.textContent=(role==='editor'?'Entrou como editor: para publicar é preciso a aprovação do administrador. ':'')+(dirty?'Tem alterações que ainda não estão no site. Clique em «Publicar no site».':'Não há alterações por publicar.')+(lp?' Última publicação: '+new Date(lp).toLocaleString('pt-PT',{dateStyle:'short',timeStyle:'short'})+'.':'');}
   function setDirty(v){dirty=v;try{localStorage.setItem('ib-dirty',v?'1':'0');}catch(e){}$('ad-dirty').hidden=!v;$('adm-dot').hidden=!v;pbState();}
   function snapshot(){
     var c=document.documentElement.cloneNode(true);
-    ['#adm-fab','#adm-drawer','#adm-blk','#adm-toast','#adm-err','#adm-pv','#ad-dirty','#adm-dot','#hs-form','#topbar','#pr-form','#pm-c'].forEach(function(s){var e=c.querySelector(s);if(e)e.setAttribute('hidden','');});
+    ['#adm-fab','#adm-drawer','#adm-blk','#adm-toast','#adm-err','#adm-pv','#ad-dirty','#adm-dot','#hs-form','#topbar','#pr-form','#pm-c','#tour'].forEach(function(s){var e=c.querySelector(s);if(e)e.setAttribute('hidden','');});
+    c.querySelectorAll('.role-hide').forEach(function(x){x.classList.remove('role-hide');if(!x.getAttribute('class'))x.removeAttribute('class');});
+    ['#ad-role','#ad-pend'].forEach(function(s){c.querySelector(s).setAttribute('hidden','');});
     c.querySelector('#topbar').textContent='';c.querySelector('#adm-err').textContent='';c.querySelector('#pv-f').removeAttribute('srcdoc');c.querySelector('#pb-state').textContent='';
-    ['#adm-cb','#ad-secs','#ad-photos','#ad-houses','#hf-feats','#as-mf','#sm-rows','#sm-rates','#adm-hl','#adm-reqs','#sc-list','#sc-sec','#pr-list'].forEach(function(s){var e=c.querySelector(s);if(e)e.innerHTML='';});
+    ['#adm-cb','#ad-secs','#ad-photos','#ad-houses','#hf-feats','#as-mf','#sm-rows','#sm-rates','#adm-hl','#adm-reqs','#sc-list','#sc-sec','#pr-list','#au-list'].forEach(function(s){var e=c.querySelector(s);if(e)e.innerHTML='';});
     c.querySelectorAll('#adm-ui [data-arm]').forEach(function(x){x.removeAttribute('data-arm');});
     c.querySelectorAll('.ad-p').forEach(function(p,i){if(i)p.setAttribute('hidden','');else p.removeAttribute('hidden');});
     c.querySelectorAll('.ad-tabs button').forEach(function(b,i){b.setAttribute('aria-selected',i?'false':'true');});
     c.querySelector('#ad-lpt').classList.add('on');c.querySelector('#ad-len').classList.remove('on');
     c.querySelector('#ad-pub').textContent='Publicar no site';c.querySelector('#pb-pub').textContent='Publicar no site';c.querySelector('#pb-reset').textContent='Descartar alterações locais';
     c.querySelectorAll('[contenteditable]').forEach(function(x){x.removeAttribute('contenteditable');});
+    c.querySelectorAll('.tour-hl').forEach(function(x){x.classList.remove('tour-hl');if(!x.getAttribute('class'))x.removeAttribute('class');});
     c.querySelectorAll('.adm-sel').forEach(function(x){x.classList.remove('adm-sel');if(!x.getAttribute('class'))x.removeAttribute('class');});
     c.querySelectorAll('details,dialog').forEach(function(d){d.removeAttribute('open');});
     c.querySelectorAll('#qrows,#qres,#dl').forEach(function(x){x.innerHTML='';});
@@ -1158,12 +1181,17 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
     mm('property','og:type','website');mm('property','og:title',t);mm('property','og:description',d);
     if(u){mm('property','og:url',u+'/');mm('property','og:image',u+'/og.png');mm('property','og:image:width','1200');mm('property','og:image:height','630');mm('name','twitter:card','summary_large_image');mm('name','twitter:image',u+'/og.png');
       var lk=c.ownerDocument.createElement('link');lk.setAttribute('rel','canonical');lk.setAttribute('href',u+'/');hd.appendChild(lk);}
+    c.querySelectorAll('link[rel=manifest],link[rel=apple-touch-icon],meta[name=theme-color],script[type="application/ld+json"]').forEach(function(x){x.remove();});
+    if((DATA.app||{}).on){var l1=c.ownerDocument.createElement('link');l1.setAttribute('rel','manifest');l1.setAttribute('href','manifest.webmanifest');hd.appendChild(l1);
+      var l2=c.ownerDocument.createElement('link');l2.setAttribute('rel','apple-touch-icon');l2.setAttribute('href','icon-192.png');hd.appendChild(l2);mm('name','theme-color',cssCol('.hero .btn','backgroundColor','#1D2B33'));}
+    if(u){var sj=c.ownerDocument.createElement('script');sj.setAttribute('type','application/ld+json');sj.textContent=JSON.stringify({'@context':'https://schema.org','@type':'WebSite',name:t,url:u+'/',description:d,inLanguage:'pt-PT'});hd.appendChild(sj);}
     return c;
   }
   function saveNow(){clearTimeout(saveT);saveT=null;
     try{localStorage.setItem('ib-draft',JSON.stringify({v:SITE_V,main:(editLang==='en'&&lastMain?lastMain:snapshot().querySelector('main').innerHTML),data:DATA}));}
-    catch(e){toast('Não foi possível guardar o rascunho neste browser (fotos grandes?). Publique ou descarregue o site.');}}
-  function save(){setDirty(true);clearTimeout(saveT);saveT=setTimeout(saveNow,500);}
+    catch(e){toast('Não foi possível guardar o rascunho neste browser (fotos grandes?). Publique ou descarregue o site.');}
+    pushHist();}
+  function save(){setDirty(true);if(role==='editor'){try{localStorage.setItem('ib-pending',JSON.stringify({by:'rei',t:Date.now()}));}catch(e){}}clearTimeout(saveT);saveT=setTimeout(saveNow,500);}
   window.addEventListener('pagehide',function(){if(admin&&saveT)saveNow();});
   function markEditable(){document.querySelectorAll(EDIT_SEL).forEach(function(el){if(!el.closest(NOEDIT))el.setAttribute('contenteditable','true');});}
   // ----- editar em inglês -----
@@ -1195,14 +1223,14 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
   $('adm-fab').addEventListener('click',function(){openDrawer();});
   $('ad-close').addEventListener('click',closeDrawer);
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&admin&&!$('adm-drawer').hidden&&!document.querySelector('dialog[open]'))closeDrawer();});
-  function enter(){
-    admin=true;editLang='pt';apply('pt');document.body.classList.add('adm');markEditable();
+  function enter(r){
+    role=r==='editor'?'editor':'admin';admin=true;editLang='pt';apply('pt');document.body.classList.add('adm');markEditable();
     document.querySelectorAll('details').forEach(function(d){d.open=true;});
-    try{dirty=localStorage.getItem('ib-dirty')==='1';}catch(e){}setDirty(dirty);setSeg();openDrawer('cont');toast('Modo de edição ligado.');
+    try{dirty=localStorage.getItem('ib-dirty')==='1';}catch(e){}setDirty(dirty);setSeg();try{sessionStorage.setItem('ib-resume',role);}catch(e){}applyRole();openDrawer('cont');toast(role==='editor'?'Modo de edição ligado (editor).':'Modo de edição ligado.');pendCheck();
   }
   function leave(){
-    if(editLang==='en')toPT();saveNow();admin=false;sel(null);closeDrawer();$('adm-fab').hidden=true;$('adm-pv').hidden=true;
-    document.body.classList.remove('adm');
+    if(editLang==='en')toPT();saveNow();admin=false;try{sessionStorage.removeItem('ib-resume');}catch(e){}sel(null);closeDrawer();$('adm-fab').hidden=true;$('adm-pv').hidden=true;
+    document.body.classList.remove('adm','role-ed');
     document.querySelectorAll('[contenteditable]').forEach(function(x){x.removeAttribute('contenteditable');});
     document.querySelectorAll('details').forEach(function(d){d.open=false;});capture();
   }
@@ -1240,7 +1268,7 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
   function buildCont(){
     var b=DATA.banner||{on:false,pt:'',en:''};$('bn-on').checked=!!b.on;$('bn-pt').value=b.pt||'';$('bn-en').value=b.en||'';$('bn-from').value=b.from||'';$('bn-to').value=b.to||'';schedList();
     var c=DATA.contact;$('as-email').value=c.email;$('as-phone').value=c.phone;$('as-addr').value=c.addr;
-    var w=DATA.wa;$('wa-on').checked=!!w.on;$('wa-num').value=w.num||'';$('wa-pt').value=w.pt||'';$('wa-en').value=w.en||'';
+    $('tr-on').checked=(DATA.tour||{}).on!==false;var w=DATA.wa;$('wa-on').checked=!!w.on;$('wa-num').value=w.num||'';$('wa-pt').value=w.pt||'';$('wa-en').value=w.en||'';
     var st=DATA.site;$('st-title').value=st.title||TITLE[0];$('st-titleen').value=st.titleEn||TITLE[1];$('st-desc').value=st.desc||(document.querySelector('meta[name=description]')||{content:''}).content;$('st-url').value=st.url||'';
     secList();buildPhotos();
   }
@@ -1425,6 +1453,186 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
   function ppSave(){DATA.pop={on:$('pp-on').checked,code:$('pp-code').value,pt:$('pp-pt').value.trim(),en:$('pp-en').value.trim()};save();}
   ['pp-on','pp-code','pp-pt','pp-en'].forEach(function(id){$(id).addEventListener('input',ppSave);$(id).addEventListener('change',ppSave);});
   $('pp-prev').addEventListener('click',function(){showPromo(true);});
+  // ===== demonstração guiada =====
+  var tourI=-1,tourSteps=[],tourTimers=[],tourAuto=null,tourLang0=0,tourLangChanged=false;
+  function gE(i){return document.getElementById(i);}
+  function tVis(s){if(!s.sel)return true;var e=document.querySelector(s.sel);if(!e)return false;var r=e.getBoundingClientRect();return !!(e.offsetParent||r.width)&&getComputedStyle(e).display!=='none';}
+  function tourDefs(){return [
+   {sel:'.hero .demo',t:['A casa interativa','The interactive house'],x:['Cada botão controla a casa. Veja os cenários: Bom dia, Sair de casa, Cinema e Boa noite.','Every button controls the house. Watch the scenes: Good morning, Leaving home, Movie night and Good night.'],
+    act:function(){['bomdia','sair','cinema','noite'].forEach(function(s,i){tourTimers.push(setTimeout(function(){var b=document.querySelector('.sc[data-s="'+s+'"]');if(b)b.click();},i*2300));});}},
+   {sel:'.hero .meter',t:['Energia em tempo real','Energy in real time'],x:['O painel mostra o consumo, a produção solar e se a casa compra ou injeta energia na rede.','The panel shows consumption, solar production and whether the house buys energy from or feeds it to the grid.']},
+   {sel:'#casas .models',t:['Os modelos de casa','The house models'],x:['Cada casa passa sozinha de dia para noite e mostra o que a domótica faz em cada momento.','Each house switches from day to night on its own and shows what home automation does at each moment.']},
+   {sel:'.cmpbox',t:['Comparador','Comparison'],x:['Compare lado a lado quartos, área, preço e equipamentos de cada modelo.','Compare bedrooms, area, price and equipment of each model side by side.']},
+   {sel:'#orcamento .calc',t:['Orçamento à medida','A tailor-made quote'],x:['Escolhe-se o projeto, os serviços e as opções, e o preço, a mensalidade e a poupança calculam-se na hora.','Choose the project, services and options, and the price, monthly payment and savings are calculated on the spot.'],
+    act:function(){var b=document.querySelector('.qp1[data-p="con"]');if(b)b.click();var cd=(DATA.promos||[]).filter(codeOK)[0];if(cd)applyCodeUI(cd.code);}},
+   {sel:'#visita .vcard',t:['Marcar uma visita','Book a visit'],x:['O cliente escolhe o dia e a hora, e recebe um ficheiro para o calendário.','The customer picks the day and time, and gets a file for their calendar.']},
+   {sel:'header .lang',t:['Dois idiomas','Two languages'],x:['O site muda entre português e inglês, incluindo preços e moeda.','The site switches between Portuguese and English, including prices and currency.'],
+    act:function(){var other=L?'pt':'en',b=document.querySelector('.lang button[data-l="'+other+'"]');if(b){tourLangChanged=true;b.click();}}},
+   {sel:null,t:['Painel de edição','Editing panel'],x:['O dono edita textos, fotos, cores, preços, promoções e secções, e publica as alterações sem tocar no código.','The owner edits texts, photos, colors, prices, promotions and sections, and publishes changes without touching the code.']},
+   {sel:null,t:['Obrigado!','Thank you!'],x:['Este site é um projeto da PAP de Rodrigo e Tiago.','This site is a PAP project by Rodrigo and Tiago.']}];}
+  function tourClear(){tourTimers.forEach(clearTimeout);tourTimers=[];
+    document.querySelectorAll('.tour-hl').forEach(function(x){x.classList.remove('tour-hl');if(!x.getAttribute('class'))x.removeAttribute('class');});
+    if(tourLangChanged){tourLangChanged=false;var b=document.querySelector('.lang button[data-l="'+(tourLang0?'en':'pt')+'"]');if(b)b.click();}}
+  function tourCard(){if(tourI<0)return;var s=tourSteps[tourI],n=tourSteps.length;
+    gE('tr-n').textContent=(tourI+1)+' / '+n;gE('tr-t').textContent=s.t[L];gE('tr-p').textContent=s.x[L];
+    gE('tr-prev').textContent=L?'Back':'Anterior';gE('tr-prev').disabled=tourI===0;
+    gE('tr-play').textContent=tourAuto?(L?'⏸ Pause':'⏸ Pausar'):(L?'▶ Auto':'▶ Automático');
+    gE('tr-next').textContent=tourI===n-1?(L?'Finish':'Terminar'):(L?'Next':'Seguinte');
+    gE('tr-x').setAttribute('aria-label',L?'Close':'Fechar');gE('tour').setAttribute('aria-label',L?'Guided demo':'Demonstração guiada');}
+  function tourShow(i){tourClear();tourI=i;var s=tourSteps[i];
+    if(s.sel){var e=document.querySelector(s.sel);if(e){e.classList.add('tour-hl');e.scrollIntoView({behavior:'smooth',block:'center'});}}
+    tourCard();if(s.act)s.act();}
+  function tourStop(){clearInterval(tourAuto);tourAuto=null;tourClear();tourI=-1;gE('tour').hidden=true;}
+  function tourStart(){tourLang0=L;tourSteps=tourDefs().filter(tVis);tourI=0;gE('tour').hidden=false;tourShow(0);}
+  function renderTour(){var b=gE('tour-go');if(b)b.hidden=(DATA.tour||{}).on===false;}
+  gE('tour-go').addEventListener('click',tourStart);gE('tr-x').addEventListener('click',tourStop);
+  gE('tr-next').addEventListener('click',function(){if(tourI>=tourSteps.length-1)tourStop();else tourShow(tourI+1);});
+  gE('tr-prev').addEventListener('click',function(){if(tourI>0)tourShow(tourI-1);});
+  gE('tr-play').addEventListener('click',function(){if(tourAuto){clearInterval(tourAuto);tourAuto=null;}else tourAuto=setInterval(function(){if(tourI<tourSteps.length-1)tourShow(tourI+1);else{clearInterval(tourAuto);tourAuto=null;tourCard();}},7000);tourCard();});
+  document.addEventListener('keydown',function(e){if(tourI<0||gE('tour').hidden)return;
+    if(e.key==='ArrowRight'){e.preventDefault();gE('tr-next').click();}else if(e.key==='ArrowLeft'){e.preventDefault();gE('tr-prev').click();}else if(e.key==='Escape')tourStop();});
+  $('tr-on').addEventListener('change',function(){DATA.tour={on:this.checked};renderTour();save();});
+  // ===== app instalável e ficheiros para o Google =====
+  function hexOf(c){var m=c.match(/\d+/g)||[0,0,0];return '#'+m.slice(0,3).map(function(x){return ('0'+(+x).toString(16)).slice(-2);}).join('');}
+  function cssCol(sel,prop,f){var e=document.querySelector(sel);return e?hexOf(getComputedStyle(e)[prop]):f;}
+  function appManifest(){var s=DATA.site||{};return JSON.stringify({name:s.title||TITLE[0],short_name:'iBuild',start_url:'./',scope:'./',display:'standalone',background_color:cssCol('body','backgroundColor','#F2F5F3'),theme_color:cssCol('.hero .btn','backgroundColor','#1D2B33'),lang:'pt-PT',
+    icons:[{src:'icon-192.png',sizes:'192x192',type:'image/png'},{src:'icon-512.png',sizes:'512x512',type:'image/png',purpose:'any maskable'}]},null,2);}
+  function swSrc(){return "var C='ibuild-"+Date.now()+"',A=['./','./index.html','./manifest.webmanifest','./icon-192.png'];\n"+
+    "self.addEventListener('install',function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(A);}).then(function(){return self.skipWaiting();}));});\n"+
+    "self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(x){return x!==C;}).map(function(x){return caches.delete(x);}));}).then(function(){return self.clients.claim();}));});\n"+
+    "self.addEventListener('fetch',function(e){if(e.request.method!=='GET')return;e.respondWith(fetch(e.request).then(function(r){var cp=r.clone();caches.open(C).then(function(c){c.put(e.request,cp);});return r;}).catch(function(){return caches.match(e.request);}));});\n";}
+  function sitemapSrc(u){return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n  <url><loc>'+u+'/</loc><lastmod>'+todayISO()+'</lastmod></url>\n</urlset>\n';}
+  function robotsSrc(u){return 'User-agent: *\nAllow: /\nSitemap: '+u+'/sitemap.xml\n';}
+  function iconDraw(n){var cv=document.createElement('canvas');cv.width=cv.height=n;var x=cv.getContext('2d'),bg=cssCol('.hero .btn','backgroundColor','#1D2B33');
+    x.fillStyle=bg;x.fillRect(0,0,n,n);x.fillStyle='#fff';x.beginPath();x.moveTo(.22*n,.5*n);x.lineTo(.5*n,.27*n);x.lineTo(.78*n,.5*n);x.closePath();x.fill();
+    x.fillRect(.3*n,.48*n,.4*n,.26*n);x.fillStyle=bg;x.fillRect(.46*n,.58*n,.08*n,.16*n);return cv;}
+  function pngB64(cv){return cv.toDataURL('image/png').split(',')[1];}
+  async function pubExtras(){
+    var g=ghGet();if(!g.token){openDrawer('pub');toast('Primeiro ligue ao GitHub: cole o token em «Ligação ao GitHub».');return;}
+    var u=((DATA.site||{}).url||'').replace(/\/+$/,''),ap=DATA.app||{};
+    if(ap.seo&&!u){toast('Escreva primeiro o endereço do site em Conteúdo, «Google e partilha».');return;}
+    toast('A publicar ficheiros…');
+    try{
+      var files=[['og.png',pngB64(ogDraw())]];
+      if(ap.on){files.push(['manifest.webmanifest',b64(appManifest())],['sw.js',b64(swSrc())],['icon-192.png',pngB64(iconDraw(192))],['icon-512.png',pngB64(iconDraw(512))]);}
+      if(ap.seo&&u){files.push(['sitemap.xml',b64(sitemapSrc(u))],['robots.txt',b64(robotsSrc(u))]);}
+      var r=await fetch(ghBase(g)+'?ref='+enc(g.branch),{headers:ghHd(g)});if(!r.ok)throw {s:r.status};
+      var sha={};(await r.json()).forEach(function(f){sha[f.name]=f.sha;});
+      for(var i=0;i<files.length;i++){var body={message:'Ficheiro '+files[i][0]+' (modo de edição)',content:files[i][1],branch:g.branch};if(sha[files[i][0]])body.sha=sha[files[i][0]];
+        var q=await fetch(ghBase(g)+'/'+enc(files[i][0]),{method:'PUT',headers:ghHd(g),body:JSON.stringify(body)});if(!q.ok)throw {s:q.status};}
+      toast('Ficheiros publicados ('+files.length+'). Publique agora o site para ligar tudo.');
+    }catch(e){toast(ghErr(e));}
+  }
+  $('ap-pub').addEventListener('click',pubExtras);
+  function saveApp(){DATA.app={on:$('ap-on').checked,seo:$('ap-seo').checked};save();}
+  $('ap-on').addEventListener('change',saveApp);$('ap-seo').addEventListener('change',saveApp);
+  function appInit(){if(!('serviceWorker' in navigator)||!/^https?:/.test(location.protocol)||admin)return;
+    if((DATA.app||{}).on)navigator.serviceWorker.register('sw.js').catch(function(){});
+    else navigator.serviceWorker.getRegistrations().then(function(rs){rs.forEach(function(r){r.unregister();});}).catch(function(){});}
+  // ===== desfazer e refazer =====
+  var hist={s:[],i:-1},histReady=false;
+  function idb(cb){try{var r=indexedDB.open('ib-edit',1);r.onupgradeneeded=function(){r.result.createObjectStore('k');};r.onsuccess=function(){cb(r.result);};r.onerror=function(){cb(null);};}catch(e){cb(null);}}
+  function idbGet(cb){idb(function(db){if(!db){cb(null);return;}var q=db.transaction('k').objectStore('k').get('hist');q.onsuccess=function(){cb(q.result||null);};q.onerror=function(){cb(null);};});}
+  function idbSet(v,cb){idb(function(db){if(!db){if(cb)cb();return;}try{var tx=db.transaction('k','readwrite');tx.objectStore('k').put(v,'hist');tx.oncomplete=function(){if(cb)cb();};tx.onerror=function(){if(cb)cb();};}catch(e){if(cb)cb();}});}
+  function curState(){return JSON.stringify({main:(editLang==='en'&&lastMain?lastMain:snapshot().querySelector('main').innerHTML),data:DATA});}
+  function undoBtns(){$('ad-undo').disabled=!(hist.i>0);$('ad-redo').disabled=!(hist.i<hist.s.length-1);}
+  function pushHist(){if(!histReady)return;var s=curState();if(hist.s[hist.i]===s)return;hist.s=hist.s.slice(0,hist.i+1);hist.s.push(s);if(hist.s.length>25)hist.s.shift();hist.i=hist.s.length-1;idbSet(hist);undoBtns();}
+  function histInit(){var skip=false;try{skip=sessionStorage.getItem('ib-hist-skip')==='1';sessionStorage.removeItem('ib-hist-skip');}catch(e){}
+    idbGet(function(h){histReady=true;hist=(h&&h.s&&h.s.length)?h:{s:[],i:-1};
+      if(!skip||!hist.s.length){var s=curState();if(hist.s[hist.i]!==s){hist.s=hist.s.slice(0,hist.i+1);hist.s.push(s);hist.i=hist.s.length-1;idbSet(hist);}}undoBtns();});}
+  function goHist(d){if(!histReady)return;var j=hist.i+d;if(j<0||j>=hist.s.length)return;var st=JSON.parse(hist.s[j]);hist.i=j;
+    try{localStorage.setItem('ib-draft',JSON.stringify({v:SITE_V,main:st.main,data:st.data}));sessionStorage.setItem('ib-resume','1');sessionStorage.setItem('ib-hist-skip','1');}catch(e){toast('Não foi possível desfazer neste browser.');return;}
+    var done=false,go=function(){if(!done){done=true;location.reload();}};idbSet(hist,go);setTimeout(go,1500);}
+  $('ad-undo').addEventListener('click',function(){goHist(-1);});$('ad-redo').addEventListener('click',function(){goHist(1);});
+  // ===== verificação antes de publicar =====
+  function contrastAudit(){
+    function parse(c){var m=c.match(/[\d.]+/g).map(Number);return {r:m[0],g:m[1],b:m[2],a:m.length>3?m[3]:1};}
+    function lm(c){var f=function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4);};return .2126*f(c.r)+.7152*f(c.g)+.0722*f(c.b);}
+    function bgOf(e){var ls=[];while(e){var c=parse(getComputedStyle(e).backgroundColor);if(c.a>0)ls.push(c);if(c.a>=1)break;e=e.parentElement;}
+      var b={r:255,g:255,b:255};for(var i=ls.length-1;i>=0;i--){var l=ls[i];b={r:l.r*l.a+b.r*(1-l.a),g:l.g*l.a+b.g*(1-l.a),b:l.b*l.a+b.b*(1-l.a)};}return b;}
+    var res=[];
+    document.querySelectorAll('body *').forEach(function(e){
+      if(e.closest('#adm-ui,svg,script,style,[hidden],dialog,.sr,#tour,#wa'))return;
+      if(![].some.call(e.childNodes,function(n){return n.nodeType===3&&n.nodeValue.trim();}))return;
+      var cs=getComputedStyle(e);if(cs.visibility==='hidden'||cs.display==='none'||+cs.opacity===0)return;
+      var r=e.getBoundingClientRect();if(!r.width||!r.height)return;
+      var fg=parse(cs.color),bg=bgOf(e),a=fg.a,f2={r:fg.r*a+bg.r*(1-a),g:fg.g*a+bg.g*(1-a),b:fg.b*a+bg.b*(1-a)},l1=lm(f2),l2=lm(bg),ratio=(Math.max(l1,l2)+.05)/(Math.min(l1,l2)+.05),
+          sz=parseFloat(cs.fontSize),large=sz>=24||(sz>=18.66&&+cs.fontWeight>=700);
+      res.push({ok:ratio>=(large?3:4.5),ratio:Math.round(ratio*10)/10,t:e.textContent.trim().slice(0,26)});});
+    var bad=res.filter(function(x){return !x.ok;}).sort(function(a,b){return a.ratio-b.ratio;});
+    return {total:res.length,fail:bad.length,worst:bad.slice(0,3)};}
+  function auditRun(){return withPT(function(){var it=[];
+    var noalt=[].filter.call(document.querySelectorAll('main img'),function(i){return i.id!=='main'&&!(i.getAttribute('alt')||'').trim();});
+    if(noalt.length)it.push({l:'warn',t:noalt.length+' foto(s) sem descrição (texto alternativo). Escreva a legenda em Conteúdo, Fotos.'});
+    var ph=/lorem|ipsum|novo serviço|nova casa|ibuild nova|nova foto|new service|xxx/i,cnt=0;
+    nodes.forEach(function(o){if(ph.test(o.pt)&&o.n.parentNode&&o.n.parentNode.closest('main'))cnt++;});
+    [].forEach.call(document.querySelectorAll('.th'),function(t){if(ph.test(t.dataset.cap||''))cnt++;});
+    if(cnt)it.push({l:'warn',t:cnt+' texto(s) de exemplo por substituir (por exemplo «Novo serviço» ou «Nova foto»).'});
+    var badL=[];document.querySelectorAll('a[href^="#"]').forEach(function(a){var h=a.getAttribute('href');if(h.length>1&&!document.querySelector(h)&&!a.closest('#adm-ui'))badL.push(h);});
+    if(badL.length)it.push({l:'warn',t:'Ligações para secções que não existem: '+badL.slice(0,3).join(', ')+'.'});
+    document.querySelectorAll('main section[data-custom]').forEach(function(s){if(!s.textContent.trim())it.push({l:'warn',t:'A secção «'+secName(s)+'» está vazia.'});});
+    var w=DATA.wa||{};if(w.on&&!(w.num||'').replace(/\D/g,''))it.push({l:'warn',t:'O botão de WhatsApp está ligado mas falta o número.'});
+    var b=DATA.banner||{};if(b.on&&!(b.pt||b.en))it.push({l:'warn',t:'A faixa do topo está ligada mas sem texto.'});
+    if(b.on&&b.to&&todayISO()>b.to)it.push({l:'info',t:'A faixa do topo já terminou (data de fim passada).'});
+    (DATA.promos||[]).forEach(function(p){if(p.on&&p.to&&todayISO()>p.to)it.push({l:'info',t:'O código '+p.code+' está ativo mas já expirou.'});});
+    if((DATA.pop||{}).on&&!((DATA.pop.pt||'')+(DATA.pop.en||'')).trim())it.push({l:'warn',t:'O pop-up está ligado mas sem mensagem.'});
+    var ca=contrastAudit();if(ca.fail)it.push({l:'warn',t:'Contraste baixo em '+ca.fail+' texto(s), por exemplo «'+ca.worst[0].t+'» ('+ca.worst[0].ratio+':1; o mínimo recomendado é 4,5:1).',fix:true});
+    var miss=0;nodes.forEach(function(o){var k=o.pt.trim();if(k.length>=4&&/[A-Za-zÀ-ÿ]{4,}/.test(k)&&!(k in EN)&&o.n.parentNode&&o.n.parentNode.closest('main'))miss++;});
+    if(miss)it.push({l:'info',t:miss+' texto(s) ainda sem tradução para inglês (use «Editar em: English»).'});
+    var s=DATA.site||{};if(!s.url)it.push({l:'info',t:'Falta o endereço do site (imagem de partilha e Google).'});
+    if(!ghGet().token)it.push({l:'info',t:'Ainda não ligou ao GitHub (necessário para publicar daqui).'});
+    return it;});}
+  function auditShow(it,publishing){
+    var h=it.length?it.map(function(x){return '<li><span>'+(x.l==='warn'?'⚠️':'ℹ️')+'</span><span>'+esc(x.t)+'</span></li>';}).join(''):'<li><span>✅</span><span>Tudo em ordem. Não foram encontrados problemas.</span></li>';
+    $('au-list').innerHTML=h;$('au-fix').hidden=!it.some(function(x){return x.fix;});$('au-pub').hidden=!publishing;$('au-t').textContent=publishing?'Antes de publicar':'Verificação do site';openD($('adm-audit'));}
+  function preflight(){var it=auditRun();if(it.some(function(x){return x.l==='warn';})){auditShow(it,true);return;}publish();}
+  function dk(hex,k){var n=parseInt(hex.slice(1),16);return '#'+[16,8,0].map(function(s){return ('0'+Math.max(0,Math.round(((n>>s)&255)*k)).toString(16)).slice(-2);}).join('');}
+  $('au-fix').addEventListener('click',function(){
+    var base=(DATA.palette&&DATA.palette.c)?Object.assign({},DATA.palette.c):toObj(PAL[0][2]),acc=base.accent,k=1;
+    for(var n=0;n<16;n++){DATA.palette={id:'custom',c:Object.assign({},base,{accent:acc})};applyPalette(DATA.palette);if(!withPT(contrastAudit).fail)break;k-=.04;acc=dk(base.accent,k);}
+    save();var it=auditRun();auditShow(it,!$('au-pub').hidden);toast('Cor de destaque escurecida o mínimo necessário.');});
+  $('au-close').addEventListener('click',function(){closeD($('adm-audit'));});
+  $('au-pub').addEventListener('click',function(){closeD($('adm-audit'));publish();});
+  $('au-run').addEventListener('click',function(){auditShow(auditRun(),false);});
+  // ===== perfis: administrador e editor =====
+  function hideGroup(txt,on){var hs=document.querySelectorAll('.ad-p h4');for(var i=0;i<hs.length;i++){if(hs[i].textContent.trim()!==txt)continue;var n=hs[i];while(n&&(n===hs[i]||n.tagName!=='H4')){n.classList.toggle('role-hide',on);n=n.nextElementSibling;}}}
+  function applyRole(){var ed=role==='editor';document.body.classList.toggle('role-ed',ed);
+    var rb=$('ad-role');rb.hidden=!ed;rb.textContent='Editor · precisa de aprovação';
+    document.querySelector('.ad-tabs button[data-t="conta"]').classList.toggle('role-hide',ed);
+    ['Ligação ao GitHub','Formulários','Estatísticas de visitas','Pedidos recebidos','Rascunho'].forEach(function(t){hideGroup(t,ed);});
+    updatePend();pbState();}
+  function getPending(){try{return JSON.parse(localStorage.getItem('ib-pending')||'null');}catch(e){return null;}}
+  function clearPending(){try{localStorage.removeItem('ib-pending');}catch(e){}if(typeof updatePend==='function')updatePend();}
+  function updatePend(){var b=$('ad-pend');if(b)b.hidden=!(role==='admin'&&admin&&getPending());}
+  function approved(){return role==='admin'||Date.now()<apprUntil;}
+  function askAdmin(cb){apprCb=cb;$('ar-pin').value='';$('ar-err').hidden=true;openD($('adm-appr'));setTimeout(function(){$('ar-pin').focus();},60);}
+  async function apprTry(){
+    var e=$('ar-err'),ll=lockLeft();if(ll>0){e.textContent='Demasiadas tentativas. Aguarde '+Math.ceil(ll/1000)+' segundos.';e.hidden=false;return;}
+    var ok=false;try{ok=(await hashPw(norm($('ar-pin').value),DATA.auth))===DATA.auth.hash;}catch(x){}
+    $('ar-pin').value='';
+    if(ok){try{localStorage.removeItem('ib-fails');localStorage.removeItem('ib-lock');}catch(x){}apprUntil=Date.now()+5*60000;clearPending();closeD($('adm-appr'));var cb=apprCb;apprCb=null;toast('Aprovado pelo administrador (válido durante 5 minutos).');if(cb)cb();return;}
+    var f=1;try{f=(+localStorage.getItem('ib-fails')||0)+1;localStorage.setItem('ib-fails',f);}catch(x){}
+    e.textContent='Palavra-passe de administrador errada.';e.hidden=false;
+    if(f>=3){try{localStorage.setItem('ib-lock',Date.now()+Math.min(3600,30*Math.pow(2,f-3))*1000);}catch(x){}}
+  }
+  $('ar-ok').addEventListener('click',apprTry);
+  $('ar-pin').addEventListener('keydown',function(e){if(e.key==='Enter')apprTry();});
+  $('ar-cancel').addEventListener('click',function(){apprCb=null;closeD($('adm-appr'));});
+  function guard(el){el.addEventListener('click',function(e){var t=e.target.closest('button');if(!t||approved())return;e.stopImmediatePropagation();e.preventDefault();askAdmin(function(){t.click();});},true);}
+  ['ad-pub','pb-pub','ap-pub','pb-dl','adm-hl'].forEach(function(id){guard($(id));});
+  function pendCheck(){if(role!=='admin'){return;}var pd=getPending();updatePend();if(!pd)return;
+    $('pd-m').textContent='O editor «'+(pd.by||'rei')+'» fez alterações em '+new Date(pd.t).toLocaleString('pt-PT',{dateStyle:'short',timeStyle:'short'})+' que ainda não foram aprovadas. Pode ver o resultado no site e depois aceitar ou rejeitar.';openD($('adm-pend'));}
+  $('ad-pend').addEventListener('click',function(){var pd=getPending();if(!pd)return;pendCheck();});
+  $('pd-later').addEventListener('click',function(){closeD($('adm-pend'));});
+  $('pd-ok').addEventListener('click',function(){clearPending();closeD($('adm-pend'));toast('Alterações aceites. Já pode publicar.');});
+  $('pd-no').addEventListener('click',function(){var b=this;if(b.dataset.arm!=='1'){b.dataset.arm='1';b.textContent='Confirmar rejeição?';setTimeout(function(){b.dataset.arm='';b.textContent='Rejeitar';},4000);return;}
+    try{localStorage.removeItem('ib-draft');localStorage.removeItem('ib-dirty');localStorage.removeItem('ib-pending');}catch(e){}location.reload();});
+  $('ed-on').addEventListener('change',function(){DATA.editorOn=this.checked;save();toast(this.checked?'Perfil de editor ativo.':'Perfil de editor desativado.');});
+  $('ed-save').addEventListener('click',async function(){var a=norm($('ed-np').value),e=$('ed-se');
+    if(a.length<3){e.textContent='A palavra-passe do editor precisa de pelo menos 3 caracteres.';e.hidden=false;return;}
+    if(a===norm('6767')){e.textContent='Tem de ser diferente da do administrador.';e.hidden=false;return;}
+    var s=crypto.getRandomValues(new Uint8Array(16)),au={salt:Array.from(s).map(function(x){return x.toString(16).padStart(2,'0');}).join(''),iter:150000};
+    au.hash=await hashPw(a,au);DATA.auth2=au;e.hidden=true;$('ed-np').value='';save();toast('Palavra-passe do editor guardada. Publique o site para ela passar a valer.');});
   // ----- conta e entrada -----
   $('ad-secs').addEventListener('change',function(e){var i=e.target.closest('input');if(!i)return;
     document.getElementById(i.dataset.id).classList.toggle('sec-off',!i.checked);altSections();syncLinks();save();});
@@ -1566,7 +1774,7 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
     $('as-gt').placeholder=g.token?'(token guardado neste browser)':'Cole aqui o token do GitHub';}
   function ghSave(){var g=ghGet(),t=$('as-gt').value.trim();g.owner=$('as-gu').value.trim();g.repo=$('as-gr').value.trim();g.branch=$('as-gb').value.trim()||'main';g.path=$('as-gp').value.trim()||'index.html';if(t)g.token=t;
     try{localStorage.setItem(GHK,JSON.stringify(g));}catch(e){}}
-  function buildPub(){ghFill();$('adm-form').value=DATA.formUrl||'';$('gc-code').value=(DATA.stats&&DATA.stats.code)||'';$('gc-open').href=DATA.stats&&DATA.stats.code?'https://'+DATA.stats.code+'.goatcounter.com':'https://www.goatcounter.com/signup';pbState();}
+  function buildPub(){ghFill();$('adm-form').value=DATA.formUrl||'';$('gc-code').value=(DATA.stats&&DATA.stats.code)||'';$('gc-open').href=DATA.stats&&DATA.stats.code?'https://'+DATA.stats.code+'.goatcounter.com':'https://www.goatcounter.com/signup';$('ap-on').checked=!!(DATA.app||{}).on;$('ap-seo').checked=(DATA.app||{}).seo!==false;pbState();}
   $('gh-save').addEventListener('click',function(){ghSave();ghFill();toast('Ligação guardada.');});
   $('gh-forget').addEventListener('click',function(){var g=ghGet();g.token='';try{localStorage.setItem(GHK,JSON.stringify(g));}catch(e){}ghFill();toast('Token esquecido neste browser.');});
   $('adm-form').addEventListener('input',function(){DATA.formUrl=this.value.trim();save();});
@@ -1588,12 +1796,12 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
       var sha=await getSha(g),html=withPT(function(){return '<!DOCTYPE html>\n'+snapshot().outerHTML;}),
           body={message:'Atualização feita no modo de edição do site',content:b64(html),branch:g.branch};if(sha)body.sha=sha;
       var q=await fetch(ghBase(g)+'/'+pathEnc(g.path),{method:'PUT',headers:ghHd(g),body:JSON.stringify(body)});if(!q.ok)throw {s:q.status};
-      try{localStorage.setItem('ib-lastpub',String(Date.now()));}catch(e){}setDirty(false);
+      try{localStorage.setItem('ib-lastpub',String(Date.now()));}catch(e){}setDirty(false);clearPending();
       toast('Publicado! O Render demora cerca de 1 a 2 minutos a mostrar a versão nova.');
     }catch(e){toast(ghErr(e));}
   }
   function pubArm(b){if(b.dataset.arm!=='1'){b.dataset.arm='1';b.textContent='Confirmar publicação?';setTimeout(function(){b.dataset.arm='';b.textContent='Publicar no site';},4000);return;}
-    b.dataset.arm='';b.textContent='Publicar no site';publish();}
+    b.dataset.arm='';b.textContent='Publicar no site';preflight();}
   $('ad-pub').addEventListener('click',function(){pubArm(this);});$('pb-pub').addEventListener('click',function(){pubArm(this);});
   $('pb-dl').addEventListener('click',function(){
     var s=withPT(function(){return '<!DOCTYPE html>\n'+snapshot().outerHTML;}),bl=new Blob([s],{type:'text/html'}),a=document.createElement('a');
@@ -1624,7 +1832,7 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
       var raw=await fetch(ghBase(g)+'/'+pathEnc(g.path)+'?ref='+enc(b.dataset.sha),{headers:ghHd(g,true)});if(!raw.ok)throw {s:raw.status};
       var txt=await raw.text(),sha=await getSha(g),body={message:'Versão restaurada pelo modo de edição ('+b.dataset.sha.slice(0,7)+')',content:b64(txt),branch:g.branch};if(sha)body.sha=sha;
       var q=await fetch(ghBase(g)+'/'+pathEnc(g.path),{method:'PUT',headers:ghHd(g),body:JSON.stringify(body)});if(!q.ok)throw {s:q.status};
-      try{localStorage.removeItem('ib-draft');localStorage.setItem('ib-lastpub',String(Date.now()));}catch(x){}setDirty(false);
+      try{localStorage.removeItem('ib-draft');localStorage.setItem('ib-lastpub',String(Date.now()));}catch(x){}setDirty(false);clearPending();
       toast('Versão restaurada! O Render demora 1 a 2 minutos a atualizar. Depois recarregue o site.');histOpen();
     }catch(err){b.disabled=false;b.textContent='Restaurar';toast(ghErr(err));}
   });
@@ -1645,9 +1853,9 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
   async function tryPin(){
     var ll=lockLeft();if(ll>0){err.textContent='Demasiadas tentativas. Aguarde '+Math.ceil(ll/1000)+' segundos.';err.hidden=false;return;}
     if(!(window.crypto&&crypto.subtle&&DATA.auth)){err.textContent='Este browser não permite a verificação segura.';err.hidden=false;return;}
-    var ok=false;try{ok=(await hashPw(norm(pin.value),DATA.auth))===DATA.auth.hash;}catch(e){}
+    var pw=norm(pin.value),r='';try{if((await hashPw(pw,DATA.auth))===DATA.auth.hash)r='admin';else if(DATA.editorOn!==false&&DATA.auth2&&(await hashPw(pw,DATA.auth2))===DATA.auth2.hash)r='editor';}catch(e){}
     pin.value='';
-    if(ok){try{localStorage.removeItem('ib-fails');localStorage.removeItem('ib-lock');localStorage.setItem('skipgc','t');}catch(e){}closeD(lg);enter();return;}
+    if(r){try{localStorage.removeItem('ib-fails');localStorage.removeItem('ib-lock');localStorage.setItem('skipgc','t');}catch(e){}closeD(lg);enter(r);return;}
     var f=1;try{f=(+localStorage.getItem('ib-fails')||0)+1;localStorage.setItem('ib-fails',f);}catch(e){}
     err.textContent='Palavra-passe errada.';err.hidden=false;
     if(f>=3){try{localStorage.setItem('ib-lock',Date.now()+Math.min(3600,30*Math.pow(2,f-3))*1000);}catch(e){}}
@@ -1660,149 +1868,9 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
   var saved=null;try{saved=localStorage.getItem('ib-lang');}catch(e){}
   show(0);
   apply(saved==='en'?'en':'pt');
-  promoInit();
+  promoInit();appInit();
+  try{var rs=sessionStorage.getItem('ib-resume');if(rs==='1'||rs==='admin')enter('admin');else if(rs==='editor')enter('editor');}catch(e){}
 })();
 </script>
-
-
-<script src="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/js/content/sm.js" data-pname="recorder-screenshot-v3" data-asset-path="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/"></script><div style="display: none" class="ubey-RecordingScreen-count-down ubey-RecordingScreen-count-down-container">
-          <style>
-              .ubey-RecordingScreen-count-down-container {
-                  position: fixed;
-                  height: 100vh;
-                  width: 100vw;
-                  top: 0;
-                  left: 0;
-                  z-index: 9999999999999;
-                  background-color: rgba(0, 0, 0, 0.2);
-              }
-      
-              .ubey-RecordingScreen-count-down-content {
-                  position: absolute;
-                  display: flex;
-                  top: 50%;
-                  left: 50%;
-                  justify-content: center;
-                  align-items: center;
-                  color: white;
-                  height: 15em;
-                  width: 15em;
-                  transform: translate(-50%, -100%);
-                  background-color: rgba(0, 0, 0, 0.6);
-                  border-radius: 50%;
-              }
-      
-              #ubey-RecordingScreen-count-count {
-                  font-size: 14em;
-                  transform: translateY(-2%);
-              }
-          </style>
-          <div class="ubey-RecordingScreen-count-down-content">
-              <span id="ubey-RecordingScreen-count-count"></span>
-          </div>
-      </div><g0-textarea-recorder-host id="g0-textarea-recorder"></g0-textarea-recorder-host><g0-widget-host id="g0-widget"></g0-widget-host><g0-ratings-popup-host id="g0-ratings-popup"></g0-ratings-popup-host><script src="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/js/content/sm.js" data-pname="recorder-screenshot-v3" data-asset-path="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/"></script><div style="display: none" class="ubey-RecordingScreen-count-down ubey-RecordingScreen-count-down-container">
-          <style>
-              .ubey-RecordingScreen-count-down-container {
-                  position: fixed;
-                  height: 100vh;
-                  width: 100vw;
-                  top: 0;
-                  left: 0;
-                  z-index: 9999999999999;
-                  background-color: rgba(0, 0, 0, 0.2);
-              }
-      
-              .ubey-RecordingScreen-count-down-content {
-                  position: absolute;
-                  display: flex;
-                  top: 50%;
-                  left: 50%;
-                  justify-content: center;
-                  align-items: center;
-                  color: white;
-                  height: 15em;
-                  width: 15em;
-                  transform: translate(-50%, -100%);
-                  background-color: rgba(0, 0, 0, 0.6);
-                  border-radius: 50%;
-              }
-      
-              #ubey-RecordingScreen-count-count {
-                  font-size: 14em;
-                  transform: translateY(-2%);
-              }
-          </style>
-          <div class="ubey-RecordingScreen-count-down-content">
-              <span id="ubey-RecordingScreen-count-count"></span>
-          </div>
-      </div><g0-textarea-recorder-host id="g0-textarea-recorder"></g0-textarea-recorder-host><g0-widget-host id="g0-widget"></g0-widget-host><g0-ratings-popup-host id="g0-ratings-popup"></g0-ratings-popup-host><script src="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/js/content/sm.js" data-pname="recorder-screenshot-v3" data-asset-path="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/"></script><div style="display: none" class="ubey-RecordingScreen-count-down ubey-RecordingScreen-count-down-container">
-          <style>
-              .ubey-RecordingScreen-count-down-container {
-                  position: fixed;
-                  height: 100vh;
-                  width: 100vw;
-                  top: 0;
-                  left: 0;
-                  z-index: 9999999999999;
-                  background-color: rgba(0, 0, 0, 0.2);
-              }
-      
-              .ubey-RecordingScreen-count-down-content {
-                  position: absolute;
-                  display: flex;
-                  top: 50%;
-                  left: 50%;
-                  justify-content: center;
-                  align-items: center;
-                  color: white;
-                  height: 15em;
-                  width: 15em;
-                  transform: translate(-50%, -100%);
-                  background-color: rgba(0, 0, 0, 0.6);
-                  border-radius: 50%;
-              }
-      
-              #ubey-RecordingScreen-count-count {
-                  font-size: 14em;
-                  transform: translateY(-2%);
-              }
-          </style>
-          <div class="ubey-RecordingScreen-count-down-content">
-              <span id="ubey-RecordingScreen-count-count"></span>
-          </div>
-      </div><g0-textarea-recorder-host id="g0-textarea-recorder"></g0-textarea-recorder-host><g0-ratings-popup-host id="g0-ratings-popup"></g0-ratings-popup-host><g0-widget-host id="g0-widget"></g0-widget-host><script src="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/js/content/sm.js" data-pname="recorder-screenshot-v3" data-asset-path="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/"></script><div style="display: none" class="ubey-RecordingScreen-count-down ubey-RecordingScreen-count-down-container">
-          <style>
-              .ubey-RecordingScreen-count-down-container {
-                  position: fixed;
-                  height: 100vh;
-                  width: 100vw;
-                  top: 0;
-                  left: 0;
-                  z-index: 9999999999999;
-                  background-color: rgba(0, 0, 0, 0.2);
-              }
-      
-              .ubey-RecordingScreen-count-down-content {
-                  position: absolute;
-                  display: flex;
-                  top: 50%;
-                  left: 50%;
-                  justify-content: center;
-                  align-items: center;
-                  color: white;
-                  height: 15em;
-                  width: 15em;
-                  transform: translate(-50%, -100%);
-                  background-color: rgba(0, 0, 0, 0.6);
-                  border-radius: 50%;
-              }
-      
-              #ubey-RecordingScreen-count-count {
-                  font-size: 14em;
-                  transform: translateY(-2%);
-              }
-          </style>
-          <div class="ubey-RecordingScreen-count-down-content">
-              <span id="ubey-RecordingScreen-count-count"></span>
-          </div>
-      </div><g0-textarea-recorder-host id="g0-textarea-recorder"></g0-textarea-recorder-host><g0-ratings-popup-host id="g0-ratings-popup"></g0-ratings-popup-host><g0-widget-host id="g0-widget"></g0-widget-host></body></html>
+</body>
+</html>
