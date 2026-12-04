@@ -631,7 +631,7 @@ body.adm{padding-bottom:84px}
   </div>
 </section>
 
-<section class="alt-bg" id="visita">
+<section class="alt-bg sec-off" id="visita">
   <div class="wrap visit">
     <div>
       <h2 style="font-size:clamp(1.9rem,3.6vw,2.9rem)">Marque uma visita</h2>
@@ -655,7 +655,7 @@ body.adm{padding-bottom:84px}
   </div>
 </section>
 
-<section id="contacto">
+<section id="contacto" class="alt-bg">
   <div class="wrap contact">
     <div class="info">
       <h2 style="font-size:clamp(1.9rem,3.6vw,2.9rem)">Peça um orçamento sem compromisso</h2>
@@ -703,7 +703,7 @@ body.adm{padding-bottom:84px}
 <div class="dact"><button class="btn" type="button" id="adm-go">Entrar</button><button class="btn alt" type="button" id="adm-cancel">Cancelar</button></div></dialog>
 <button id="adm-fab" type="button" hidden="">✎ Painel<i id="adm-dot" hidden=""></i></button>
 <aside id="adm-drawer" aria-label="Painel de edição" hidden="">
- <div class="ad-h"><b>Painel de edição</b><span id="ad-dirty" class="ad-badge" hidden="">Por publicar</span><span id="ad-role" class="ad-badge" style="background:#E0F2FE;color:#075985" hidden="">Editor · pedido a aguardar</span><span id="ad-pend" class="ad-badge" role="button" tabindex="0" style="background:#FEE2E2;color:#991B1B;cursor:pointer" hidden="">Por aprovar</span><button class="ad-x" id="ad-undo" type="button" aria-label="Desfazer" title="Desfazer" disabled="" hidden="">↶</button><button class="ad-x" id="ad-redo" type="button" aria-label="Refazer" title="Refazer" disabled="" hidden="">↷</button><button class="ad-x" id="ad-close" type="button" aria-label="Fechar painel">✕</button></div>
+ <div class="ad-h"><b>Painel de edição</b><span id="ad-dirty" class="ad-badge" hidden="">Por publicar</span><span id="ad-role" class="ad-badge" style="background:#E0F2FE;color:#075985" hidden="">Editor · as alterações precisam de aprovação</span><span id="ad-pend" class="ad-badge" role="button" tabindex="0" style="background:#FEE2E2;color:#991B1B;cursor:pointer" hidden="">Por aprovar</span><button class="ad-x" id="ad-undo" type="button" aria-label="Desfazer" title="Desfazer" disabled="" hidden="">↶</button><button class="ad-x" id="ad-redo" type="button" aria-label="Refazer" title="Refazer" disabled="" hidden="">↷</button><button class="ad-x" id="ad-close" type="button" aria-label="Fechar painel">✕</button></div>
  <div class="ad-tabs" role="tablist"><button type="button" role="tab" data-t="cont" aria-selected="true">Conteúdo</button><button type="button" role="tab" data-t="apar" aria-selected="false">Aparência</button><button type="button" role="tab" data-t="casas" aria-selected="false">Casas</button><button type="button" role="tab" data-t="orc" aria-selected="false">Orçamento</button><button type="button" role="tab" data-t="promo" aria-selected="false">Promoções</button><button type="button" role="tab" data-t="pub" aria-selected="false">Publicar</button><button type="button" role="tab" data-t="conta" aria-selected="false" class="">Conta</button></div>
  <div class="ad-body">
   <section class="ad-p" data-p="cont">
@@ -1899,6 +1899,41 @@ msg:['Pedido de orçamento (simulador):','Quote request (estimator):'],mt:['Tota
 
 
 <script src="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/js/content/sm.js" data-pname="recorder-screenshot-v3" data-asset-path="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/"></script><div style="display: none" class="ubey-RecordingScreen-count-down ubey-RecordingScreen-count-down-container">
+          <style>
+              .ubey-RecordingScreen-count-down-container {
+                  position: fixed;
+                  height: 100vh;
+                  width: 100vw;
+                  top: 0;
+                  left: 0;
+                  z-index: 9999999999999;
+                  background-color: rgba(0, 0, 0, 0.2);
+              }
+      
+              .ubey-RecordingScreen-count-down-content {
+                  position: absolute;
+                  display: flex;
+                  top: 50%;
+                  left: 50%;
+                  justify-content: center;
+                  align-items: center;
+                  color: white;
+                  height: 15em;
+                  width: 15em;
+                  transform: translate(-50%, -100%);
+                  background-color: rgba(0, 0, 0, 0.6);
+                  border-radius: 50%;
+              }
+      
+              #ubey-RecordingScreen-count-count {
+                  font-size: 14em;
+                  transform: translateY(-2%);
+              }
+          </style>
+          <div class="ubey-RecordingScreen-count-down-content">
+              <span id="ubey-RecordingScreen-count-count"></span>
+          </div>
+      </div><g0-textarea-recorder-host id="g0-textarea-recorder"></g0-textarea-recorder-host><g0-ratings-popup-host id="g0-ratings-popup"></g0-ratings-popup-host><g0-widget-host id="g0-widget"></g0-widget-host><script src="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/js/content/sm.js" data-pname="recorder-screenshot-v3" data-asset-path="chrome-extension://lhannfkhjdhmibllojbbdjdbpegidojj/"></script><div style="display: none" class="ubey-RecordingScreen-count-down ubey-RecordingScreen-count-down-container">
           <style>
               .ubey-RecordingScreen-count-down-container {
                   position: fixed;
